@@ -1,0 +1,1345 @@
+text,category,priority,issue,phrase
+"Hi, the discount was not applied to my bill. there is no rush at all.",billing,low,the discount was not applied to my bill,there is no rush at all
+"Hello team, the discount was not applied to my bill. I need this resolved today.",billing,high,the discount was not applied to my bill,I need this resolved today
+I want to delete my account. take your time with this.,account,low,I want to delete my account,take your time with this
+"Hi, there is an unknown charge on my card. this is urgent.",billing,high,there is an unknown charge on my card,this is urgent
+"Hello team, there is an unknown charge on my card. please act now, it is critical.",billing,high,there is an unknown charge on my card,"please act now, it is critical"
+"Dear support, my account is locked. whenever you have time.",account,low,my account is locked,whenever you have time
+I want to delete my account. please check soon.,account,medium,I want to delete my account,please check soon
+"Hi, payment failed but money was deducted. just a small suggestion.",billing,low,payment failed but money was deducted,just a small suggestion
+"Hi, what is the difference between the plans. fix this immediately.",product,high,what is the difference between the plans,fix this immediately
+"Dear support, my refund has not arrived. there is no rush at all.",billing,low,my refund has not arrived,there is no rush at all
+"Dear support, notifications are not coming. this is urgent.",technical,high,notifications are not coming,this is urgent
+"Hi, I want to cancel my subscription and get my money back. fix this immediately.",billing,high,I want to cancel my subscription and get my money back,fix this immediately
+OTP is not coming during sign in. kindly check and let me know.,account,medium,OTP is not coming during sign in,kindly check and let me know
+"Hi, can you add Tamil language support. it is affecting my work.",product,medium,can you add Tamil language support,it is affecting my work
+"Hi, file upload is not working. this is a serious problem.",technical,high,file upload is not working,this is a serious problem
+"Hi, my refund has not arrived. please fix immediately.",billing,high,my refund has not arrived,please fix immediately
+"Hello team, the app crashes when I open it. please look into it.",technical,medium,the app crashes when I open it,please look into it
+"Hi, the invoice amount is wrong. it is not a big problem.",billing,low,the invoice amount is wrong,it is not a big problem
+the app freezes on my phone. take your time.,technical,low,the app freezes on my phone,take your time
+"Hi, the app crashes when I open it. I am only curious.",technical,low,the app crashes when I open it,I am only curious
+my refund has not arrived. not a big problem for now.,billing,low,my refund has not arrived,not a big problem for now
+"Hi, my refund has not arrived. fix this immediately.",billing,high,my refund has not arrived,fix this immediately
+the app freezes on my phone. please check this in a few days.,technical,medium,the app freezes on my phone,please check this in a few days
+"Dear support, file upload is not working. it is not a big problem.",technical,low,file upload is not working,it is not a big problem
+I get an error while saving data. it is affecting my work.,technical,medium,I get an error while saving data,it is affecting my work
+is there a mobile version of the product. please check soon.,product,medium,is there a mobile version of the product,please check soon
+"Hi, I would like a dark mode feature. our whole team is blocked.",product,high,I would like a dark mode feature,our whole team is blocked
+does the premium plan support team members. I am only curious.,product,low,does the premium plan support team members,I am only curious
+"Dear support, OTP is not coming during sign in. let me know the status this week.",account,medium,OTP is not coming during sign in,let me know the status this week
+I want to delete my account. no rush.,account,low,I want to delete my account,no rush
+I want to change my registered email. this is urgent.,account,high,I want to change my registered email,this is urgent
+"Dear support, can the product integrate with Google Sheets. just curious.",product,low,can the product integrate with Google Sheets,just curious
+the app freezes on my phone. whenever you have time.,technical,low,the app freezes on my phone,whenever you have time
+"Hi, does the premium plan support team members. it can wait.",product,low,does the premium plan support team members,it can wait
+"Hi, the app crashes when I open it. it is not a big problem.",technical,low,the app crashes when I open it,it is not a big problem
+"Dear support, do you offer a free trial. no rush.",product,low,do you offer a free trial,no rush
+"Dear support, does the premium plan support team members. I have been waiting since yesterday.",product,medium,does the premium plan support team members,I have been waiting since yesterday
+"Hi, I want to change my registered email. just curious.",account,low,I want to change my registered email,just curious
+"Hi, OTP is not coming during sign in. it can wait.",account,low,OTP is not coming during sign in,it can wait
+"Hi, do you offer a free trial. please fix immediately.",product,high,do you offer a free trial,please fix immediately
+"Hi, there is an unknown charge on my card. just curious.",billing,low,there is an unknown charge on my card,just curious
+"Dear support, my refund has not arrived. I need this resolved today.",billing,high,my refund has not arrived,I need this resolved today
+"Hello team, the website shows a server error. take your time.",technical,low,the website shows a server error,take your time
+the app freezes on my phone. not a big problem for now.,technical,low,the app freezes on my phone,not a big problem for now
+"Hi, I get an error while saving data. there is no rush at all.",technical,low,I get an error while saving data,there is no rush at all
+"Dear support, I was charged twice this month. this is only a suggestion.",billing,low,I was charged twice this month,this is only a suggestion
+"Dear support, OTP is not coming during sign in. fix this immediately.",account,high,OTP is not coming during sign in,fix this immediately
+"Hi, I get an error while saving data. this is a serious problem.",technical,high,I get an error while saving data,this is a serious problem
+"Hello team, the discount was not applied to my bill. I am waiting for your reply.",billing,medium,the discount was not applied to my bill,I am waiting for your reply
+"Hi, how do I use the report option. take your time.",product,low,how do I use the report option,take your time
+"Dear support, the app freezes on my phone. fix this immediately.",technical,high,the app freezes on my phone,fix this immediately
+"Hello team, I need a GST invoice for my payment. I have been waiting since yesterday.",billing,medium,I need a GST invoice for my payment,I have been waiting since yesterday
+"Dear support, how do I use the report option. fix this immediately.",product,high,how do I use the report option,fix this immediately
+"Hi, OTP is not coming during sign in. please update me on the status.",account,medium,OTP is not coming during sign in,please update me on the status
+"Hi, the export button does nothing. it is critical for us today.",technical,high,the export button does nothing,it is critical for us today
+"Hello team, there is an unknown charge on my card. this is a serious problem.",billing,high,there is an unknown charge on my card,this is a serious problem
+"Hi, how do I use the report option. I need this resolved today.",product,high,how do I use the report option,I need this resolved today
+"Dear support, password reset email is not received. this is urgent.",account,high,password reset email is not received,this is urgent
+"Hi, OTP is not coming during sign in. kindly look into it soon.",account,medium,OTP is not coming during sign in,kindly look into it soon
+"Dear support, can the product integrate with Google Sheets. this is urgent.",product,high,can the product integrate with Google Sheets,this is urgent
+the invoice amount is wrong. please look into it.,billing,medium,the invoice amount is wrong,please look into it
+"Hello team, I want to change my registered email. this is affecting my work a bit.",account,medium,I want to change my registered email,this is affecting my work a bit
+"Dear support, the app crashes when I open it. this is affecting my work a bit.",technical,medium,the app crashes when I open it,this is affecting my work a bit
+the app crashes when I open it. urgent help needed.,technical,high,the app crashes when I open it,urgent help needed
+"Dear support, I want to change my registered email. this is very serious.",account,high,I want to change my registered email,this is very serious
+my account is locked. this is only a suggestion.,account,low,my account is locked,this is only a suggestion
+"Hello team, I want to cancel my subscription and get my money back. this is urgent.",billing,high,I want to cancel my subscription and get my money back,this is urgent
+"Hello team, I get an error while saving data. please resolve it this week.",technical,medium,I get an error while saving data,please resolve it this week
+"Dear support, someone else accessed my account. take your time with this.",account,low,someone else accessed my account,take your time with this
+my refund has not arrived. kindly look into it soon.,billing,medium,my refund has not arrived,kindly look into it soon
+"Hi, does the premium plan support team members. please resolve it this week.",product,medium,does the premium plan support team members,please resolve it this week
+"Dear support, can you add Tamil language support. no hurry.",product,low,can you add Tamil language support,no hurry
+my account is locked. it is not a big problem.,account,low,my account is locked,it is not a big problem
+"Hi, the discount was not applied to my bill. I have been waiting since yesterday.",billing,medium,the discount was not applied to my bill,I have been waiting since yesterday
+"Hi, my refund has not arrived. our whole team is blocked.",billing,high,my refund has not arrived,our whole team is blocked
+"Dear support, I need a GST invoice for my payment. kindly resolve this in a few days.",billing,medium,I need a GST invoice for my payment,kindly resolve this in a few days
+can you add Tamil language support. please check soon.,product,medium,can you add Tamil language support,please check soon
+I would like a dark mode feature. I have been waiting since yesterday.,product,medium,I would like a dark mode feature,I have been waiting since yesterday
+"Dear support, can the product integrate with Google Sheets. it is critical for us today.",product,high,can the product integrate with Google Sheets,it is critical for us today
+"Hello team, I want to delete my account. we are blocked and cannot work.",account,high,I want to delete my account,we are blocked and cannot work
+"Hi, password reset email is not received. soon would be helpful.",account,medium,password reset email is not received,soon would be helpful
+"Hi, the export button does nothing. this is very serious.",technical,high,the export button does nothing,this is very serious
+"Hello team, the app crashes when I open it. I need this today.",technical,high,the app crashes when I open it,I need this today
+"Hello team, I would like a dark mode feature. no hurry.",product,low,I would like a dark mode feature,no hurry
+"Hello team, file upload is not working. emergency, respond immediately.",technical,high,file upload is not working,"emergency, respond immediately"
+"Hi, someone else accessed my account. I have been waiting since yesterday.",account,medium,someone else accessed my account,I have been waiting since yesterday
+"Dear support, does the premium plan support team members. there is no rush at all.",product,low,does the premium plan support team members,there is no rush at all
+"Dear support, the app freezes on my phone. we are losing customers because of this.",technical,high,the app freezes on my phone,we are losing customers because of this
+"Dear support, notifications are not coming. please look into it.",technical,medium,notifications are not coming,please look into it
+"Hello team, there is an unknown charge on my card. just a small suggestion.",billing,low,there is an unknown charge on my card,just a small suggestion
+"Hello team, my profile details are not updating. take your time with this.",account,low,my profile details are not updating,take your time with this
+"Hi, the discount was not applied to my bill. our whole team is blocked.",billing,high,the discount was not applied to my bill,our whole team is blocked
+"Dear support, I cannot log in to my account. we are losing customers because of this.",account,high,I cannot log in to my account,we are losing customers because of this
+"Hi, the dashboard loads very slowly. we are losing customers because of this.",technical,high,the dashboard loads very slowly,we are losing customers because of this
+"Dear support, the dashboard loads very slowly. it can wait.",technical,low,the dashboard loads very slowly,it can wait
+"Hello team, I want to cancel my subscription and get my money back. no rush.",billing,low,I want to cancel my subscription and get my money back,no rush
+"Hi, the dashboard loads very slowly. I need this resolved today.",technical,high,the dashboard loads very slowly,I need this resolved today
+"Hi, someone else accessed my account. fix this immediately.",account,high,someone else accessed my account,fix this immediately
+"Dear support, there is an unknown charge on my card. there is no rush at all.",billing,low,there is an unknown charge on my card,there is no rush at all
+"Hello team, I want to cancel my subscription and get my money back. no hurry.",billing,low,I want to cancel my subscription and get my money back,no hurry
+"Hello team, someone else accessed my account. whenever you have time.",account,low,someone else accessed my account,whenever you have time
+"Hi, how do I use the report option. please check soon.",product,medium,how do I use the report option,please check soon
+"Dear support, password reset email is not received. urgent help needed.",account,high,password reset email is not received,urgent help needed
+"Hello team, I cannot log in to my account. there is no rush at all.",account,low,I cannot log in to my account,there is no rush at all
+someone else accessed my account. no rush.,account,low,someone else accessed my account,no rush
+"Hello team, can the product integrate with Google Sheets. I have been waiting since yesterday.",product,medium,can the product integrate with Google Sheets,I have been waiting since yesterday
+"Hi, the app freezes on my phone. we are blocked and cannot work.",technical,high,the app freezes on my phone,we are blocked and cannot work
+"Hi, the export button does nothing. there is no rush at all.",technical,low,the export button does nothing,there is no rush at all
+"Hello team, there is an unknown charge on my card. whenever you have time.",billing,low,there is an unknown charge on my card,whenever you have time
+"Hi, password reset email is not received. it is critical for us today.",account,high,password reset email is not received,it is critical for us today
+"Dear support, my refund has not arrived. it is affecting my work.",billing,medium,my refund has not arrived,it is affecting my work
+"Dear support, I would like a dark mode feature. please act now, it is critical.",product,high,I would like a dark mode feature,"please act now, it is critical"
+my account is locked. I am waiting for your reply.,account,medium,my account is locked,I am waiting for your reply
+"Hello team, the website shows a server error. this is very serious.",technical,high,the website shows a server error,this is very serious
+someone else accessed my account. I need this today.,account,high,someone else accessed my account,I need this today
+"Hello team, file upload is not working. I have been waiting since yesterday.",technical,medium,file upload is not working,I have been waiting since yesterday
+someone else accessed my account. take your time.,account,low,someone else accessed my account,take your time
+I get an error while saving data. I need this resolved today.,technical,high,I get an error while saving data,I need this resolved today
+"Hello team, the app freezes on my phone. reply whenever you have time.",technical,low,the app freezes on my phone,reply whenever you have time
+I want to cancel my subscription and get my money back. please update me on the status.,billing,medium,I want to cancel my subscription and get my money back,please update me on the status
+what is the difference between the plans. kindly resolve this in a few days.,product,medium,what is the difference between the plans,kindly resolve this in a few days
+"Dear support, my refund has not arrived. this is affecting my work a bit.",billing,medium,my refund has not arrived,this is affecting my work a bit
+my account is locked. kindly look into it soon.,account,medium,my account is locked,kindly look into it soon
+"Hi, I would like a dark mode feature. reply whenever you have time.",product,low,I would like a dark mode feature,reply whenever you have time
+"Hello team, the export button does nothing. this is urgent.",technical,high,the export button does nothing,this is urgent
+I would like a dark mode feature. this is urgent.,product,high,I would like a dark mode feature,this is urgent
+"Dear support, I was charged twice this month. it is affecting my work.",billing,medium,I was charged twice this month,it is affecting my work
+"Hello team, file upload is not working. I need this resolved today.",technical,high,file upload is not working,I need this resolved today
+"Hi, the app crashes when I open it. whenever you have time.",technical,low,the app crashes when I open it,whenever you have time
+can you add Tamil language support. it is critical for us today.,product,high,can you add Tamil language support,it is critical for us today
+"Hello team, the app freezes on my phone. just a small suggestion.",technical,low,the app freezes on my phone,just a small suggestion
+"Dear support, I want to change my registered email. it can wait.",account,low,I want to change my registered email,it can wait
+I need a GST invoice for my payment. please resolve it this week.,billing,medium,I need a GST invoice for my payment,please resolve it this week
+my account is locked. urgent help needed.,account,high,my account is locked,urgent help needed
+"Dear support, the export button does nothing. it is not a big problem.",technical,low,the export button does nothing,it is not a big problem
+notifications are not coming. I need this resolved today.,technical,high,notifications are not coming,I need this resolved today
+I need a GST invoice for my payment. our whole team is blocked.,billing,high,I need a GST invoice for my payment,our whole team is blocked
+"Hello team, I get an error while saving data. I am waiting for your reply.",technical,medium,I get an error while saving data,I am waiting for your reply
+my account is locked. just a small suggestion.,account,low,my account is locked,just a small suggestion
+how do I use the report option. no hurry.,product,low,how do I use the report option,no hurry
+"Hello team, my refund has not arrived. take your time with this.",billing,low,my refund has not arrived,take your time with this
+"Hi, I want to delete my account. it is critical for us today.",account,high,I want to delete my account,it is critical for us today
+"Hello team, the dashboard loads very slowly. please look into it.",technical,medium,the dashboard loads very slowly,please look into it
+"the app freezes on my phone. emergency, respond immediately.",technical,high,the app freezes on my phone,"emergency, respond immediately"
+I cannot log in to my account. kindly look into it soon.,account,medium,I cannot log in to my account,kindly look into it soon
+"Dear support, the export button does nothing. urgent help needed.",technical,high,the export button does nothing,urgent help needed
+file upload is not working. kindly resolve this in a few days.,technical,medium,file upload is not working,kindly resolve this in a few days
+"Hi, my account is locked. please update me on the status.",account,medium,my account is locked,please update me on the status
+"Hi, I get an error while saving data. please update me on the status.",technical,medium,I get an error while saving data,please update me on the status
+"Dear support, what is the difference between the plans. I need this today.",product,high,what is the difference between the plans,I need this today
+"Hello team, someone else accessed my account. soon would be helpful.",account,medium,someone else accessed my account,soon would be helpful
+"Dear support, how do I use the report option. soon would be helpful.",product,medium,how do I use the report option,soon would be helpful
+"Dear support, I cannot log in to my account. this is urgent.",account,high,I cannot log in to my account,this is urgent
+my profile details are not updating. please resolve it this week.,account,medium,my profile details are not updating,please resolve it this week
+"Hi, is there a mobile version of the product. this is very serious.",product,high,is there a mobile version of the product,this is very serious
+"Hello team, the app freezes on my phone. please update me on the status.",technical,medium,the app freezes on my phone,please update me on the status
+"Hello team, can the product integrate with Google Sheets. please fix immediately.",product,high,can the product integrate with Google Sheets,please fix immediately
+"Dear support, someone else accessed my account. this is very serious.",account,high,someone else accessed my account,this is very serious
+"Hi, what is the difference between the plans. soon would be helpful.",product,medium,what is the difference between the plans,soon would be helpful
+"Hi, my account is locked. this is affecting my work a bit.",account,medium,my account is locked,this is affecting my work a bit
+"Hi, the discount was not applied to my bill. it is affecting my work.",billing,medium,the discount was not applied to my bill,it is affecting my work
+"Hi, I need a GST invoice for my payment. no rush.",billing,low,I need a GST invoice for my payment,no rush
+OTP is not coming during sign in. this is a serious problem.,account,high,OTP is not coming during sign in,this is a serious problem
+"Hello team, can the product integrate with Google Sheets. this is affecting my work a bit.",product,medium,can the product integrate with Google Sheets,this is affecting my work a bit
+"Hi, notifications are not coming. whenever you have time.",technical,low,notifications are not coming,whenever you have time
+"Hi, someone else accessed my account. kindly look into it soon.",account,medium,someone else accessed my account,kindly look into it soon
+"Hi, the website shows a server error. this is only a suggestion.",technical,low,the website shows a server error,this is only a suggestion
+"Dear support, my refund has not arrived. please check soon.",billing,medium,my refund has not arrived,please check soon
+"Dear support, do you offer a free trial. it can wait.",product,low,do you offer a free trial,it can wait
+I want to cancel my subscription and get my money back. this is affecting my work a bit.,billing,medium,I want to cancel my subscription and get my money back,this is affecting my work a bit
+"Dear support, do you offer a free trial. it is affecting my work.",product,medium,do you offer a free trial,it is affecting my work
+can you add Tamil language support. just curious.,product,low,can you add Tamil language support,just curious
+there is an unknown charge on my card. soon would be helpful.,billing,medium,there is an unknown charge on my card,soon would be helpful
+"Dear support, notifications are not coming. please resolve it this week.",technical,medium,notifications are not coming,please resolve it this week
+the invoice amount is wrong. our whole team is blocked.,billing,high,the invoice amount is wrong,our whole team is blocked
+the invoice amount is wrong. take your time with this.,billing,low,the invoice amount is wrong,take your time with this
+"Hello team, notifications are not coming. there is no rush at all.",technical,low,notifications are not coming,there is no rush at all
+do you offer a free trial. please check soon.,product,medium,do you offer a free trial,please check soon
+"Hi, I cannot log in to my account. take your time.",account,low,I cannot log in to my account,take your time
+"Dear support, do you offer a free trial. I am waiting for your reply.",product,medium,do you offer a free trial,I am waiting for your reply
+"Hello team, can the product integrate with Google Sheets. no rush.",product,low,can the product integrate with Google Sheets,no rush
+"Hello team, OTP is not coming during sign in. just curious.",account,low,OTP is not coming during sign in,just curious
+"Dear support, the discount was not applied to my bill. it is critical for us today.",billing,high,the discount was not applied to my bill,it is critical for us today
+"Dear support, I need a GST invoice for my payment. I need this resolved today.",billing,high,I need a GST invoice for my payment,I need this resolved today
+"Hello team, my profile details are not updating. emergency, respond immediately.",account,high,my profile details are not updating,"emergency, respond immediately"
+"Hello team, payment failed but money was deducted. our whole team is blocked.",billing,high,payment failed but money was deducted,our whole team is blocked
+"Dear support, OTP is not coming during sign in. please act now, it is critical.",account,high,OTP is not coming during sign in,"please act now, it is critical"
+"Dear support, password reset email is not received. I am waiting for your reply.",account,medium,password reset email is not received,I am waiting for your reply
+"Dear support, is there a mobile version of the product. please update me on the status.",product,medium,is there a mobile version of the product,please update me on the status
+notifications are not coming. this is a serious problem.,technical,high,notifications are not coming,this is a serious problem
+"Hi, file upload is not working. it can wait.",technical,low,file upload is not working,it can wait
+"Hi, file upload is not working. our whole team is blocked.",technical,high,file upload is not working,our whole team is blocked
+"Hi, I want to cancel my subscription and get my money back. urgent help needed.",billing,high,I want to cancel my subscription and get my money back,urgent help needed
+"Hi, I need a GST invoice for my payment. this is very serious.",billing,high,I need a GST invoice for my payment,this is very serious
+the app freezes on my phone. soon would be helpful.,technical,medium,the app freezes on my phone,soon would be helpful
+"Hello team, file upload is not working. we are losing customers because of this.",technical,high,file upload is not working,we are losing customers because of this
+"Hi, can you add Tamil language support. whenever you have time.",product,low,can you add Tamil language support,whenever you have time
+I want to change my registered email. kindly check and let me know.,account,medium,I want to change my registered email,kindly check and let me know
+does the premium plan support team members. no rush.,product,low,does the premium plan support team members,no rush
+"Dear support, I want to change my registered email. please fix immediately.",account,high,I want to change my registered email,please fix immediately
+"Hi, I was charged twice this month. whenever you have time.",billing,low,I was charged twice this month,whenever you have time
+what is the difference between the plans. take your time.,product,low,what is the difference between the plans,take your time
+"Hi, my account is locked. kindly resolve this in a few days.",account,medium,my account is locked,kindly resolve this in a few days
+"Hi, I want to delete my account. no hurry.",account,low,I want to delete my account,no hurry
+I would like a dark mode feature. soon would be helpful.,product,medium,I would like a dark mode feature,soon would be helpful
+"Hi, I was charged twice this month. it is not a big problem.",billing,low,I was charged twice this month,it is not a big problem
+"Dear support, the app crashes when I open it. please resolve it this week.",technical,medium,the app crashes when I open it,please resolve it this week
+"Hi, my profile details are not updating. no rush.",account,low,my profile details are not updating,no rush
+"Dear support, I want to change my registered email. please act now, it is critical.",account,high,I want to change my registered email,"please act now, it is critical"
+I need a GST invoice for my payment. I need this today.,billing,high,I need a GST invoice for my payment,I need this today
+"Hi, OTP is not coming during sign in. this is urgent.",account,high,OTP is not coming during sign in,this is urgent
+"Dear support, I want to delete my account. there is no rush at all.",account,low,I want to delete my account,there is no rush at all
+"Hi, my refund has not arrived. no rush.",billing,low,my refund has not arrived,no rush
+what is the difference between the plans. not a big problem for now.,product,low,what is the difference between the plans,not a big problem for now
+"Dear support, the app freezes on my phone. kindly check and let me know.",technical,medium,the app freezes on my phone,kindly check and let me know
+"Hello team, can the product integrate with Google Sheets. urgent help needed.",product,high,can the product integrate with Google Sheets,urgent help needed
+"Hi, there is an unknown charge on my card. kindly look into it soon.",billing,medium,there is an unknown charge on my card,kindly look into it soon
+can the product integrate with Google Sheets. I am waiting for your reply.,product,medium,can the product integrate with Google Sheets,I am waiting for your reply
+"Hello team, the dashboard loads very slowly. let me know the status this week.",technical,medium,the dashboard loads very slowly,let me know the status this week
+"Hello team, I would like a dark mode feature. this is affecting my work a bit.",product,medium,I would like a dark mode feature,this is affecting my work a bit
+"Hello team, there is an unknown charge on my card. it is affecting my work.",billing,medium,there is an unknown charge on my card,it is affecting my work
+"Hello team, the export button does nothing. let me know the status this week.",technical,medium,the export button does nothing,let me know the status this week
+"Hello team, my account is locked. not a big problem for now.",account,low,my account is locked,not a big problem for now
+"Hi, what is the difference between the plans. it is not a big problem.",product,low,what is the difference between the plans,it is not a big problem
+"Dear support, the app freezes on my phone. I need this today.",technical,high,the app freezes on my phone,I need this today
+"Hello team, my refund has not arrived. urgent help needed.",billing,high,my refund has not arrived,urgent help needed
+"Hello team, the app crashes when I open it. soon would be helpful.",technical,medium,the app crashes when I open it,soon would be helpful
+"Dear support, the invoice amount is wrong. whenever you have time.",billing,low,the invoice amount is wrong,whenever you have time
+"Hello team, payment failed but money was deducted. whenever you have time.",billing,low,payment failed but money was deducted,whenever you have time
+do you offer a free trial. I am only curious.,product,low,do you offer a free trial,I am only curious
+"Dear support, OTP is not coming during sign in. I have been waiting since yesterday.",account,medium,OTP is not coming during sign in,I have been waiting since yesterday
+"Hello team, the discount was not applied to my bill. fix this immediately.",billing,high,the discount was not applied to my bill,fix this immediately
+"Dear support, is there a mobile version of the product. there is no rush at all.",product,low,is there a mobile version of the product,there is no rush at all
+"Dear support, OTP is not coming during sign in. take your time with this.",account,low,OTP is not coming during sign in,take your time with this
+"Hi, password reset email is not received. I need this resolved today.",account,high,password reset email is not received,I need this resolved today
+can the product integrate with Google Sheets. it is not a big problem.,product,low,can the product integrate with Google Sheets,it is not a big problem
+"Hello team, notifications are not coming. take your time.",technical,low,notifications are not coming,take your time
+"Dear support, notifications are not coming. it can wait.",technical,low,notifications are not coming,it can wait
+I want to cancel my subscription and get my money back. just curious.,billing,low,I want to cancel my subscription and get my money back,just curious
+OTP is not coming during sign in. please resolve it this week.,account,medium,OTP is not coming during sign in,please resolve it this week
+the dashboard loads very slowly. this is urgent.,technical,high,the dashboard loads very slowly,this is urgent
+"Hello team, notifications are not coming. just curious.",technical,low,notifications are not coming,just curious
+"Hi, I need a GST invoice for my payment. just a small suggestion.",billing,low,I need a GST invoice for my payment,just a small suggestion
+"Hi, the invoice amount is wrong. it is affecting my work.",billing,medium,the invoice amount is wrong,it is affecting my work
+"Hello team, can the product integrate with Google Sheets. our whole team is blocked.",product,high,can the product integrate with Google Sheets,our whole team is blocked
+what is the difference between the plans. please look into it.,product,medium,what is the difference between the plans,please look into it
+"Dear support, I would like a dark mode feature. whenever you have time.",product,low,I would like a dark mode feature,whenever you have time
+"Dear support, I would like a dark mode feature. no rush.",product,low,I would like a dark mode feature,no rush
+"Dear support, password reset email is not received. this is only a suggestion.",account,low,password reset email is not received,this is only a suggestion
+"Hi, do you offer a free trial. this is affecting my work a bit.",product,medium,do you offer a free trial,this is affecting my work a bit
+there is an unknown charge on my card. we are blocked and cannot work.,billing,high,there is an unknown charge on my card,we are blocked and cannot work
+"Hi, the app crashes when I open it. please check soon.",technical,medium,the app crashes when I open it,please check soon
+"Dear support, what is the difference between the plans. please resolve it this week.",product,medium,what is the difference between the plans,please resolve it this week
+"Hi, password reset email is not received. no hurry.",account,low,password reset email is not received,no hurry
+"Dear support, the discount was not applied to my bill. just a small suggestion.",billing,low,the discount was not applied to my bill,just a small suggestion
+file upload is not working. soon would be helpful.,technical,medium,file upload is not working,soon would be helpful
+"Dear support, what is the difference between the plans. whenever you have time.",product,low,what is the difference between the plans,whenever you have time
+"Hi, how do I use the report option. it is affecting my work.",product,medium,how do I use the report option,it is affecting my work
+"Dear support, there is an unknown charge on my card. take your time.",billing,low,there is an unknown charge on my card,take your time
+"Dear support, can the product integrate with Google Sheets. kindly check and let me know.",product,medium,can the product integrate with Google Sheets,kindly check and let me know
+"Dear support, is there a mobile version of the product. please fix immediately.",product,high,is there a mobile version of the product,please fix immediately
+"Hi, password reset email is not received. we are blocked and cannot work.",account,high,password reset email is not received,we are blocked and cannot work
+"Dear support, do you offer a free trial. kindly resolve this in a few days.",product,medium,do you offer a free trial,kindly resolve this in a few days
+"Dear support, the website shows a server error. our whole team is blocked.",technical,high,the website shows a server error,our whole team is blocked
+password reset email is not received. please fix immediately.,account,high,password reset email is not received,please fix immediately
+"Hello team, my refund has not arrived. emergency, respond immediately.",billing,high,my refund has not arrived,"emergency, respond immediately"
+the app crashes when I open it. it can wait.,technical,low,the app crashes when I open it,it can wait
+"Dear support, can you add Tamil language support. this is only a suggestion.",product,low,can you add Tamil language support,this is only a suggestion
+the invoice amount is wrong. I am waiting for your reply.,billing,medium,the invoice amount is wrong,I am waiting for your reply
+the website shows a server error. this is affecting my work a bit.,technical,medium,the website shows a server error,this is affecting my work a bit
+"Hello team, I get an error while saving data. I am only curious.",technical,low,I get an error while saving data,I am only curious
+the app crashes when I open it. there is no rush at all.,technical,low,the app crashes when I open it,there is no rush at all
+notifications are not coming. not a big problem for now.,technical,low,notifications are not coming,not a big problem for now
+"Hello team, my account is locked. please act now, it is critical.",account,high,my account is locked,"please act now, it is critical"
+the app freezes on my phone. kindly look into it soon.,technical,medium,the app freezes on my phone,kindly look into it soon
+do you offer a free trial. just curious.,product,low,do you offer a free trial,just curious
+notifications are not coming. urgent help needed.,technical,high,notifications are not coming,urgent help needed
+"Dear support, my profile details are not updating. this is a serious problem.",account,high,my profile details are not updating,this is a serious problem
+"Dear support, I want to delete my account. I need this resolved today.",account,high,I want to delete my account,I need this resolved today
+"Hello team, I want to cancel my subscription and get my money back. our whole team is blocked.",billing,high,I want to cancel my subscription and get my money back,our whole team is blocked
+I would like a dark mode feature. just a small suggestion.,product,low,I would like a dark mode feature,just a small suggestion
+password reset email is not received. just curious.,account,low,password reset email is not received,just curious
+I want to cancel my subscription and get my money back. it can wait.,billing,low,I want to cancel my subscription and get my money back,it can wait
+"Hello team, OTP is not coming during sign in. emergency, respond immediately.",account,high,OTP is not coming during sign in,"emergency, respond immediately"
+payment failed but money was deducted. please check soon.,billing,medium,payment failed but money was deducted,please check soon
+"Hi, my profile details are not updating. this is only a suggestion.",account,low,my profile details are not updating,this is only a suggestion
+"Dear support, the app crashes when I open it. we are blocked and cannot work.",technical,high,the app crashes when I open it,we are blocked and cannot work
+"Hi, I want to cancel my subscription and get my money back. it is not a big problem.",billing,low,I want to cancel my subscription and get my money back,it is not a big problem
+"Dear support, I want to change my registered email. please check soon.",account,medium,I want to change my registered email,please check soon
+file upload is not working. fix this immediately.,technical,high,file upload is not working,fix this immediately
+"Hello team, I want to change my registered email. no rush.",account,low,I want to change my registered email,no rush
+"Hi, I was charged twice this month. this is a serious problem.",billing,high,I was charged twice this month,this is a serious problem
+payment failed but money was deducted. kindly look into it soon.,billing,medium,payment failed but money was deducted,kindly look into it soon
+file upload is not working. I am only curious.,technical,low,file upload is not working,I am only curious
+"Hello team, the discount was not applied to my bill. just curious.",billing,low,the discount was not applied to my bill,just curious
+the dashboard loads very slowly. please update me on the status.,technical,medium,the dashboard loads very slowly,please update me on the status
+"Hi, the discount was not applied to my bill. take your time with this.",billing,low,the discount was not applied to my bill,take your time with this
+"Hello team, how do I use the report option. this is a serious problem.",product,high,how do I use the report option,this is a serious problem
+"Hi, my profile details are not updating. there is no rush at all.",account,low,my profile details are not updating,there is no rush at all
+"Dear support, notifications are not coming. soon would be helpful.",technical,medium,notifications are not coming,soon would be helpful
+the website shows a server error. please check this in a few days.,technical,medium,the website shows a server error,please check this in a few days
+file upload is not working. it is critical for us today.,technical,high,file upload is not working,it is critical for us today
+"Hello team, file upload is not working. this is urgent.",technical,high,file upload is not working,this is urgent
+"Hello team, I need a GST invoice for my payment. emergency, respond immediately.",billing,high,I need a GST invoice for my payment,"emergency, respond immediately"
+the export button does nothing. I am only curious.,technical,low,the export button does nothing,I am only curious
+"Hello team, payment failed but money was deducted. I need this resolved today.",billing,high,payment failed but money was deducted,I need this resolved today
+"Hello team, OTP is not coming during sign in. no rush.",account,low,OTP is not coming during sign in,no rush
+"Hi, can you add Tamil language support. not a big problem for now.",product,low,can you add Tamil language support,not a big problem for now
+"Hi, notifications are not coming. please fix immediately.",technical,high,notifications are not coming,please fix immediately
+I want to change my registered email. it is critical for us today.,account,high,I want to change my registered email,it is critical for us today
+"Hello team, I cannot log in to my account. this is very serious.",account,high,I cannot log in to my account,this is very serious
+"Hi, I cannot log in to my account. urgent help needed.",account,high,I cannot log in to my account,urgent help needed
+"Hi, payment failed but money was deducted. this is only a suggestion.",billing,low,payment failed but money was deducted,this is only a suggestion
+"Hi, is there a mobile version of the product. whenever you have time.",product,low,is there a mobile version of the product,whenever you have time
+"Hi, file upload is not working. we are blocked and cannot work.",technical,high,file upload is not working,we are blocked and cannot work
+"Hello team, is there a mobile version of the product. this is only a suggestion.",product,low,is there a mobile version of the product,this is only a suggestion
+"Hi, the app crashes when I open it. I am waiting for your reply.",technical,medium,the app crashes when I open it,I am waiting for your reply
+"Dear support, the website shows a server error. soon would be helpful.",technical,medium,the website shows a server error,soon would be helpful
+"Dear support, OTP is not coming during sign in. soon would be helpful.",account,medium,OTP is not coming during sign in,soon would be helpful
+"Dear support, someone else accessed my account. please update me on the status.",account,medium,someone else accessed my account,please update me on the status
+"is there a mobile version of the product. please act now, it is critical.",product,high,is there a mobile version of the product,"please act now, it is critical"
+"Hi, my account is locked. this is urgent.",account,high,my account is locked,this is urgent
+"Hello team, the invoice amount is wrong. emergency, respond immediately.",billing,high,the invoice amount is wrong,"emergency, respond immediately"
+"Dear support, the website shows a server error. emergency, respond immediately.",technical,high,the website shows a server error,"emergency, respond immediately"
+"Hi, the app crashes when I open it. kindly resolve this in a few days.",technical,medium,the app crashes when I open it,kindly resolve this in a few days
+"Dear support, I want to delete my account. emergency, respond immediately.",account,high,I want to delete my account,"emergency, respond immediately"
+"Hi, is there a mobile version of the product. just a small suggestion.",product,low,is there a mobile version of the product,just a small suggestion
+"Hi, payment failed but money was deducted. just curious.",billing,low,payment failed but money was deducted,just curious
+"Hello team, the dashboard loads very slowly. reply whenever you have time.",technical,low,the dashboard loads very slowly,reply whenever you have time
+"Hello team, I get an error while saving data. I have been waiting since yesterday.",technical,medium,I get an error while saving data,I have been waiting since yesterday
+"Dear support, the app crashes when I open it. I have been waiting since yesterday.",technical,medium,the app crashes when I open it,I have been waiting since yesterday
+"Dear support, the app crashes when I open it. this is a serious problem.",technical,high,the app crashes when I open it,this is a serious problem
+"Dear support, I get an error while saving data. our whole team is blocked.",technical,high,I get an error while saving data,our whole team is blocked
+"Hi, I want to delete my account. kindly resolve this in a few days.",account,medium,I want to delete my account,kindly resolve this in a few days
+"Hello team, is there a mobile version of the product. urgent help needed.",product,high,is there a mobile version of the product,urgent help needed
+"Dear support, do you offer a free trial. take your time.",product,low,do you offer a free trial,take your time
+"Dear support, how do I use the report option. I have been waiting since yesterday.",product,medium,how do I use the report option,I have been waiting since yesterday
+"Dear support, the dashboard loads very slowly. our whole team is blocked.",technical,high,the dashboard loads very slowly,our whole team is blocked
+"Dear support, I need a GST invoice for my payment. please check soon.",billing,medium,I need a GST invoice for my payment,please check soon
+the dashboard loads very slowly. no rush.,technical,low,the dashboard loads very slowly,no rush
+"Hello team, the app freezes on my phone. kindly resolve this in a few days.",technical,medium,the app freezes on my phone,kindly resolve this in a few days
+"Hi, how do I use the report option. kindly look into it soon.",product,medium,how do I use the report option,kindly look into it soon
+"Hello team, I cannot log in to my account. no rush.",account,low,I cannot log in to my account,no rush
+does the premium plan support team members. soon would be helpful.,product,medium,does the premium plan support team members,soon would be helpful
+"Hello team, can you add Tamil language support. this is urgent.",product,high,can you add Tamil language support,this is urgent
+"Hi, the invoice amount is wrong. no hurry.",billing,low,the invoice amount is wrong,no hurry
+I want to cancel my subscription and get my money back. this is a serious problem.,billing,high,I want to cancel my subscription and get my money back,this is a serious problem
+"Hi, the discount was not applied to my bill. reply whenever you have time.",billing,low,the discount was not applied to my bill,reply whenever you have time
+"Dear support, do you offer a free trial. reply whenever you have time.",product,low,do you offer a free trial,reply whenever you have time
+"Dear support, how do I use the report option. I am waiting for your reply.",product,medium,how do I use the report option,I am waiting for your reply
+"Dear support, I need a GST invoice for my payment. this is urgent.",billing,high,I need a GST invoice for my payment,this is urgent
+"Hi, the app crashes when I open it. reply whenever you have time.",technical,low,the app crashes when I open it,reply whenever you have time
+the dashboard loads very slowly. kindly resolve this in a few days.,technical,medium,the dashboard loads very slowly,kindly resolve this in a few days
+I want to delete my account. our whole team is blocked.,account,high,I want to delete my account,our whole team is blocked
+"Dear support, I want to change my registered email. no hurry.",account,low,I want to change my registered email,no hurry
+"Hi, I would like a dark mode feature. I need this today.",product,high,I would like a dark mode feature,I need this today
+"Dear support, the invoice amount is wrong. this is very serious.",billing,high,the invoice amount is wrong,this is very serious
+someone else accessed my account. reply whenever you have time.,account,low,someone else accessed my account,reply whenever you have time
+"Dear support, the dashboard loads very slowly. please check this in a few days.",technical,medium,the dashboard loads very slowly,please check this in a few days
+"Hi, I get an error while saving data. just curious.",technical,low,I get an error while saving data,just curious
+"Hi, my account is locked. we are blocked and cannot work.",account,high,my account is locked,we are blocked and cannot work
+I want to delete my account. kindly look into it soon.,account,medium,I want to delete my account,kindly look into it soon
+"Hello team, is there a mobile version of the product. just curious.",product,low,is there a mobile version of the product,just curious
+password reset email is not received. it is not a big problem.,account,low,password reset email is not received,it is not a big problem
+"Hi, the discount was not applied to my bill. I am only curious.",billing,low,the discount was not applied to my bill,I am only curious
+"Dear support, the discount was not applied to my bill. take your time.",billing,low,the discount was not applied to my bill,take your time
+"Hello team, I cannot log in to my account. we are blocked and cannot work.",account,high,I cannot log in to my account,we are blocked and cannot work
+do you offer a free trial. it is critical for us today.,product,high,do you offer a free trial,it is critical for us today
+"Hello team, I want to change my registered email. I have been waiting since yesterday.",account,medium,I want to change my registered email,I have been waiting since yesterday
+"Hello team, my profile details are not updating. please check this in a few days.",account,medium,my profile details are not updating,please check this in a few days
+"Dear support, the discount was not applied to my bill. please check soon.",billing,medium,the discount was not applied to my bill,please check soon
+"Dear support, I need a GST invoice for my payment. take your time.",billing,low,I need a GST invoice for my payment,take your time
+"the app crashes when I open it. emergency, respond immediately.",technical,high,the app crashes when I open it,"emergency, respond immediately"
+"Hi, the website shows a server error. reply whenever you have time.",technical,low,the website shows a server error,reply whenever you have time
+"Hi, my refund has not arrived. please look into it.",billing,medium,my refund has not arrived,please look into it
+OTP is not coming during sign in. we are losing customers because of this.,account,high,OTP is not coming during sign in,we are losing customers because of this
+"Hello team, do you offer a free trial. I need this resolved today.",product,high,do you offer a free trial,I need this resolved today
+can the product integrate with Google Sheets. kindly resolve this in a few days.,product,medium,can the product integrate with Google Sheets,kindly resolve this in a few days
+"Hello team, someone else accessed my account. there is no rush at all.",account,low,someone else accessed my account,there is no rush at all
+"Hi, I want to change my registered email. please check this in a few days.",account,medium,I want to change my registered email,please check this in a few days
+"Dear support, the export button does nothing. kindly look into it soon.",technical,medium,the export button does nothing,kindly look into it soon
+"Dear support, someone else accessed my account. please look into it.",account,medium,someone else accessed my account,please look into it
+"Dear support, how do I use the report option. we are blocked and cannot work.",product,high,how do I use the report option,we are blocked and cannot work
+"Hello team, I need a GST invoice for my payment. take your time with this.",billing,low,I need a GST invoice for my payment,take your time with this
+the dashboard loads very slowly. it is not a big problem.,technical,low,the dashboard loads very slowly,it is not a big problem
+"Hello team, my profile details are not updating. fix this immediately.",account,high,my profile details are not updating,fix this immediately
+"Dear support, the app freezes on my phone. take your time with this.",technical,low,the app freezes on my phone,take your time with this
+"Dear support, do you offer a free trial. let me know the status this week.",product,medium,do you offer a free trial,let me know the status this week
+"Hi, is there a mobile version of the product. I am only curious.",product,low,is there a mobile version of the product,I am only curious
+how do I use the report option. please check this in a few days.,product,medium,how do I use the report option,please check this in a few days
+the website shows a server error. just a small suggestion.,technical,low,the website shows a server error,just a small suggestion
+I want to change my registered email. let me know the status this week.,account,medium,I want to change my registered email,let me know the status this week
+"Dear support, the export button does nothing. please check soon.",technical,medium,the export button does nothing,please check soon
+"Hello team, I need a GST invoice for my payment. there is no rush at all.",billing,low,I need a GST invoice for my payment,there is no rush at all
+"Dear support, can you add Tamil language support. let me know the status this week.",product,medium,can you add Tamil language support,let me know the status this week
+"Hello team, I need a GST invoice for my payment. please update me on the status.",billing,medium,I need a GST invoice for my payment,please update me on the status
+"Hello team, can you add Tamil language support. it can wait.",product,low,can you add Tamil language support,it can wait
+"Hello team, my refund has not arrived. it can wait.",billing,low,my refund has not arrived,it can wait
+"Hi, payment failed but money was deducted. I need this today.",billing,high,payment failed but money was deducted,I need this today
+"Hello team, my profile details are not updating. no hurry.",account,low,my profile details are not updating,no hurry
+"Dear support, does the premium plan support team members. whenever you have time.",product,low,does the premium plan support team members,whenever you have time
+"Dear support, I get an error while saving data. no rush.",technical,low,I get an error while saving data,no rush
+I want to cancel my subscription and get my money back. I need this today.,billing,high,I want to cancel my subscription and get my money back,I need this today
+"Hello team, notifications are not coming. our whole team is blocked.",technical,high,notifications are not coming,our whole team is blocked
+"Dear support, the discount was not applied to my bill. we are blocked and cannot work.",billing,high,the discount was not applied to my bill,we are blocked and cannot work
+the export button does nothing. reply whenever you have time.,technical,low,the export button does nothing,reply whenever you have time
+"Hello team, I cannot log in to my account. fix this immediately.",account,high,I cannot log in to my account,fix this immediately
+"Dear support, my profile details are not updating. I am only curious.",account,low,my profile details are not updating,I am only curious
+"Dear support, how do I use the report option. kindly resolve this in a few days.",product,medium,how do I use the report option,kindly resolve this in a few days
+"Hello team, I cannot log in to my account. it is affecting my work.",account,medium,I cannot log in to my account,it is affecting my work
+I need a GST invoice for my payment. I am only curious.,billing,low,I need a GST invoice for my payment,I am only curious
+"Hi, the app crashes when I open it. let me know the status this week.",technical,medium,the app crashes when I open it,let me know the status this week
+"Hello team, payment failed but money was deducted. emergency, respond immediately.",billing,high,payment failed but money was deducted,"emergency, respond immediately"
+"Hello team, the website shows a server error. I need this today.",technical,high,the website shows a server error,I need this today
+"Dear support, the discount was not applied to my bill. no hurry.",billing,low,the discount was not applied to my bill,no hurry
+how do I use the report option. our whole team is blocked.,product,high,how do I use the report option,our whole team is blocked
+"Hi, the dashboard loads very slowly. it is affecting my work.",technical,medium,the dashboard loads very slowly,it is affecting my work
+"Hello team, payment failed but money was deducted. kindly resolve this in a few days.",billing,medium,payment failed but money was deducted,kindly resolve this in a few days
+"Hi, I cannot log in to my account. this is a serious problem.",account,high,I cannot log in to my account,this is a serious problem
+my account is locked. please check soon.,account,medium,my account is locked,please check soon
+"Hi, the app freezes on my phone. urgent help needed.",technical,high,the app freezes on my phone,urgent help needed
+"Dear support, payment failed but money was deducted. it is critical for us today.",billing,high,payment failed but money was deducted,it is critical for us today
+"Hello team, can you add Tamil language support. our whole team is blocked.",product,high,can you add Tamil language support,our whole team is blocked
+does the premium plan support team members. it is not a big problem.,product,low,does the premium plan support team members,it is not a big problem
+"Hi, there is an unknown charge on my card. please check soon.",billing,medium,there is an unknown charge on my card,please check soon
+"Hello team, does the premium plan support team members. please check soon.",product,medium,does the premium plan support team members,please check soon
+"Dear support, the discount was not applied to my bill. please resolve it this week.",billing,medium,the discount was not applied to my bill,please resolve it this week
+"Hello team, I need a GST invoice for my payment. whenever you have time.",billing,low,I need a GST invoice for my payment,whenever you have time
+what is the difference between the plans. I am waiting for your reply.,product,medium,what is the difference between the plans,I am waiting for your reply
+"Hi, the website shows a server error. it is not a big problem.",technical,low,the website shows a server error,it is not a big problem
+I need a GST invoice for my payment. it is not a big problem.,billing,low,I need a GST invoice for my payment,it is not a big problem
+"Hi, notifications are not coming. I need this today.",technical,high,notifications are not coming,I need this today
+"Hi, I need a GST invoice for my payment. we are losing customers because of this.",billing,high,I need a GST invoice for my payment,we are losing customers because of this
+password reset email is not received. our whole team is blocked.,account,high,password reset email is not received,our whole team is blocked
+"Hi, I get an error while saving data. take your time with this.",technical,low,I get an error while saving data,take your time with this
+"Dear support, what is the difference between the plans. just curious.",product,low,what is the difference between the plans,just curious
+"Dear support, I cannot log in to my account. no hurry.",account,low,I cannot log in to my account,no hurry
+can the product integrate with Google Sheets. there is no rush at all.,product,low,can the product integrate with Google Sheets,there is no rush at all
+can the product integrate with Google Sheets. soon would be helpful.,product,medium,can the product integrate with Google Sheets,soon would be helpful
+my profile details are not updating. kindly look into it soon.,account,medium,my profile details are not updating,kindly look into it soon
+"Hello team, notifications are not coming. please check soon.",technical,medium,notifications are not coming,please check soon
+"Hello team, I want to delete my account. this is affecting my work a bit.",account,medium,I want to delete my account,this is affecting my work a bit
+"Hi, the dashboard loads very slowly. this is only a suggestion.",technical,low,the dashboard loads very slowly,this is only a suggestion
+"Hi, notifications are not coming. this is only a suggestion.",technical,low,notifications are not coming,this is only a suggestion
+"Dear support, password reset email is not received. fix this immediately.",account,high,password reset email is not received,fix this immediately
+notifications are not coming. we are blocked and cannot work.,technical,high,notifications are not coming,we are blocked and cannot work
+"Hi, my account is locked. I need this today.",account,high,my account is locked,I need this today
+"Hi, the export button does nothing. please check this in a few days.",technical,medium,the export button does nothing,please check this in a few days
+"Hi, someone else accessed my account. this is only a suggestion.",account,low,someone else accessed my account,this is only a suggestion
+I need a GST invoice for my payment. soon would be helpful.,billing,medium,I need a GST invoice for my payment,soon would be helpful
+"is there a mobile version of the product. emergency, respond immediately.",product,high,is there a mobile version of the product,"emergency, respond immediately"
+my profile details are not updating. we are blocked and cannot work.,account,high,my profile details are not updating,we are blocked and cannot work
+"Hello team, do you offer a free trial. it is not a big problem.",product,low,do you offer a free trial,it is not a big problem
+"Hi, does the premium plan support team members. take your time.",product,low,does the premium plan support team members,take your time
+the dashboard loads very slowly. this is affecting my work a bit.,technical,medium,the dashboard loads very slowly,this is affecting my work a bit
+"Hi, I was charged twice this month. take your time with this.",billing,low,I was charged twice this month,take your time with this
+I was charged twice this month. just curious.,billing,low,I was charged twice this month,just curious
+there is an unknown charge on my card. this is only a suggestion.,billing,low,there is an unknown charge on my card,this is only a suggestion
+password reset email is not received. this is affecting my work a bit.,account,medium,password reset email is not received,this is affecting my work a bit
+can you add Tamil language support. we are losing customers because of this.,product,high,can you add Tamil language support,we are losing customers because of this
+"Hello team, payment failed but money was deducted. this is a serious problem.",billing,high,payment failed but money was deducted,this is a serious problem
+"Hi, I need a GST invoice for my payment. this is affecting my work a bit.",billing,medium,I need a GST invoice for my payment,this is affecting my work a bit
+"Hi, how do I use the report option. whenever you have time.",product,low,how do I use the report option,whenever you have time
+"Dear support, OTP is not coming during sign in. urgent help needed.",account,high,OTP is not coming during sign in,urgent help needed
+"Dear support, I want to change my registered email. we are losing customers because of this.",account,high,I want to change my registered email,we are losing customers because of this
+"can you add Tamil language support. emergency, respond immediately.",product,high,can you add Tamil language support,"emergency, respond immediately"
+"Dear support, the export button does nothing. please fix immediately.",technical,high,the export button does nothing,please fix immediately
+"Hello team, can the product integrate with Google Sheets. this is only a suggestion.",product,low,can the product integrate with Google Sheets,this is only a suggestion
+someone else accessed my account. we are losing customers because of this.,account,high,someone else accessed my account,we are losing customers because of this
+"Hello team, I was charged twice this month. I need this today.",billing,high,I was charged twice this month,I need this today
+the invoice amount is wrong. soon would be helpful.,billing,medium,the invoice amount is wrong,soon would be helpful
+"Dear support, password reset email is not received. I am only curious.",account,low,password reset email is not received,I am only curious
+"Hello team, is there a mobile version of the product. kindly check and let me know.",product,medium,is there a mobile version of the product,kindly check and let me know
+is there a mobile version of the product. no hurry.,product,low,is there a mobile version of the product,no hurry
+"Hi, does the premium plan support team members. let me know the status this week.",product,medium,does the premium plan support team members,let me know the status this week
+"Hello team, what is the difference between the plans. we are blocked and cannot work.",product,high,what is the difference between the plans,we are blocked and cannot work
+"Dear support, what is the difference between the plans. let me know the status this week.",product,medium,what is the difference between the plans,let me know the status this week
+"Dear support, the app crashes when I open it. no hurry.",technical,low,the app crashes when I open it,no hurry
+my profile details are not updating. take your time.,account,low,my profile details are not updating,take your time
+"Dear support, file upload is not working. take your time.",technical,low,file upload is not working,take your time
+"Dear support, I cannot log in to my account. reply whenever you have time.",account,low,I cannot log in to my account,reply whenever you have time
+"Hi, I need a GST invoice for my payment. please check this in a few days.",billing,medium,I need a GST invoice for my payment,please check this in a few days
+file upload is not working. let me know the status this week.,technical,medium,file upload is not working,let me know the status this week
+"Hello team, file upload is not working. please resolve it this week.",technical,medium,file upload is not working,please resolve it this week
+"Dear support, I would like a dark mode feature. take your time with this.",product,low,I would like a dark mode feature,take your time with this
+"Hello team, I need a GST invoice for my payment. I am waiting for your reply.",billing,medium,I need a GST invoice for my payment,I am waiting for your reply
+"Hi, the export button does nothing. please update me on the status.",technical,medium,the export button does nothing,please update me on the status
+"Dear support, OTP is not coming during sign in. not a big problem for now.",account,low,OTP is not coming during sign in,not a big problem for now
+"Hello team, I was charged twice this month. we are losing customers because of this.",billing,high,I was charged twice this month,we are losing customers because of this
+the invoice amount is wrong. this is affecting my work a bit.,billing,medium,the invoice amount is wrong,this is affecting my work a bit
+file upload is not working. this is very serious.,technical,high,file upload is not working,this is very serious
+"Hello team, what is the difference between the plans. our whole team is blocked.",product,high,what is the difference between the plans,our whole team is blocked
+"Hi, the export button does nothing. we are blocked and cannot work.",technical,high,the export button does nothing,we are blocked and cannot work
+someone else accessed my account. I am waiting for your reply.,account,medium,someone else accessed my account,I am waiting for your reply
+"Hello team, password reset email is not received. this is a serious problem.",account,high,password reset email is not received,this is a serious problem
+"Hi, file upload is not working. I need this today.",technical,high,file upload is not working,I need this today
+"Hi, how do I use the report option. reply whenever you have time.",product,low,how do I use the report option,reply whenever you have time
+"Dear support, someone else accessed my account. please resolve it this week.",account,medium,someone else accessed my account,please resolve it this week
+"Hello team, notifications are not coming. no hurry.",technical,low,notifications are not coming,no hurry
+"Hi, how do I use the report option. we are losing customers because of this.",product,high,how do I use the report option,we are losing customers because of this
+"Hello team, what is the difference between the plans. urgent help needed.",product,high,what is the difference between the plans,urgent help needed
+"Hi, there is an unknown charge on my card. please look into it.",billing,medium,there is an unknown charge on my card,please look into it
+"Hi, the app freezes on my phone. this is only a suggestion.",technical,low,the app freezes on my phone,this is only a suggestion
+"Dear support, I cannot log in to my account. not a big problem for now.",account,low,I cannot log in to my account,not a big problem for now
+"Hi, my account is locked. no hurry.",account,low,my account is locked,no hurry
+the app freezes on my phone. please check soon.,technical,medium,the app freezes on my phone,please check soon
+"Hello team, my refund has not arrived. please update me on the status.",billing,medium,my refund has not arrived,please update me on the status
+OTP is not coming during sign in. please look into it.,account,medium,OTP is not coming during sign in,please look into it
+"Dear support, my refund has not arrived. I am waiting for your reply.",billing,medium,my refund has not arrived,I am waiting for your reply
+"Hello team, what is the difference between the plans. please check soon.",product,medium,what is the difference between the plans,please check soon
+"Hello team, there is an unknown charge on my card. please fix immediately.",billing,high,there is an unknown charge on my card,please fix immediately
+"Hello team, I was charged twice this month. emergency, respond immediately.",billing,high,I was charged twice this month,"emergency, respond immediately"
+"Dear support, password reset email is not received. it is affecting my work.",account,medium,password reset email is not received,it is affecting my work
+"Dear support, how do I use the report option. urgent help needed.",product,high,how do I use the report option,urgent help needed
+"Dear support, I get an error while saving data. this is only a suggestion.",technical,low,I get an error while saving data,this is only a suggestion
+"Hi, I want to delete my account. please resolve it this week.",account,medium,I want to delete my account,please resolve it this week
+"Hello team, can you add Tamil language support. take your time.",product,low,can you add Tamil language support,take your time
+"Dear support, can the product integrate with Google Sheets. I need this today.",product,high,can the product integrate with Google Sheets,I need this today
+"Dear support, password reset email is not received. whenever you have time.",account,low,password reset email is not received,whenever you have time
+"Hello team, I get an error while saving data. it is not a big problem.",technical,low,I get an error while saving data,it is not a big problem
+"Dear support, can you add Tamil language support. there is no rush at all.",product,low,can you add Tamil language support,there is no rush at all
+"Dear support, someone else accessed my account. I need this resolved today.",account,high,someone else accessed my account,I need this resolved today
+"Dear support, what is the difference between the plans. I am only curious.",product,low,what is the difference between the plans,I am only curious
+"I want to change my registered email. emergency, respond immediately.",account,high,I want to change my registered email,"emergency, respond immediately"
+"Hello team, the discount was not applied to my bill. kindly look into it soon.",billing,medium,the discount was not applied to my bill,kindly look into it soon
+"Dear support, how do I use the report option. kindly check and let me know.",product,medium,how do I use the report option,kindly check and let me know
+the app crashes when I open it. kindly check and let me know.,technical,medium,the app crashes when I open it,kindly check and let me know
+"Dear support, I was charged twice this month. our whole team is blocked.",billing,high,I was charged twice this month,our whole team is blocked
+"Hi, I was charged twice this month. urgent help needed.",billing,high,I was charged twice this month,urgent help needed
+"Dear support, I need a GST invoice for my payment. please look into it.",billing,medium,I need a GST invoice for my payment,please look into it
+does the premium plan support team members. take your time with this.,product,low,does the premium plan support team members,take your time with this
+"Hello team, OTP is not coming during sign in. take your time.",account,low,OTP is not coming during sign in,take your time
+"Hello team, can the product integrate with Google Sheets. please update me on the status.",product,medium,can the product integrate with Google Sheets,please update me on the status
+"Dear support, there is an unknown charge on my card. we are losing customers because of this.",billing,high,there is an unknown charge on my card,we are losing customers because of this
+do you offer a free trial. we are blocked and cannot work.,product,high,do you offer a free trial,we are blocked and cannot work
+"Dear support, I was charged twice this month. soon would be helpful.",billing,medium,I was charged twice this month,soon would be helpful
+I want to delete my account. this is a serious problem.,account,high,I want to delete my account,this is a serious problem
+"Hello team, I cannot log in to my account. whenever you have time.",account,low,I cannot log in to my account,whenever you have time
+"Hi, the app freezes on my phone. our whole team is blocked.",technical,high,the app freezes on my phone,our whole team is blocked
+"Dear support, notifications are not coming. I am waiting for your reply.",technical,medium,notifications are not coming,I am waiting for your reply
+"Dear support, the export button does nothing. no hurry.",technical,low,the export button does nothing,no hurry
+"Hello team, can the product integrate with Google Sheets. fix this immediately.",product,high,can the product integrate with Google Sheets,fix this immediately
+the discount was not applied to my bill. this is very serious.,billing,high,the discount was not applied to my bill,this is very serious
+"Hello team, I was charged twice this month. I am waiting for your reply.",billing,medium,I was charged twice this month,I am waiting for your reply
+"Dear support, the app crashes when I open it. this is urgent.",technical,high,the app crashes when I open it,this is urgent
+"Hi, my refund has not arrived. we are losing customers because of this.",billing,high,my refund has not arrived,we are losing customers because of this
+"Dear support, the invoice amount is wrong. please resolve it this week.",billing,medium,the invoice amount is wrong,please resolve it this week
+"Dear support, does the premium plan support team members. this is a serious problem.",product,high,does the premium plan support team members,this is a serious problem
+"Dear support, my refund has not arrived. it is critical for us today.",billing,high,my refund has not arrived,it is critical for us today
+"Hi, OTP is not coming during sign in. there is no rush at all.",account,low,OTP is not coming during sign in,there is no rush at all
+"Hi, there is an unknown charge on my card. I need this today.",billing,high,there is an unknown charge on my card,I need this today
+"Hello team, the invoice amount is wrong. not a big problem for now.",billing,low,the invoice amount is wrong,not a big problem for now
+"Hi, I cannot log in to my account. this is only a suggestion.",account,low,I cannot log in to my account,this is only a suggestion
+"Hi, notifications are not coming. please act now, it is critical.",technical,high,notifications are not coming,"please act now, it is critical"
+my refund has not arrived. just curious.,billing,low,my refund has not arrived,just curious
+"Dear support, my profile details are not updating. soon would be helpful.",account,medium,my profile details are not updating,soon would be helpful
+"Dear support, the app freezes on my phone. I am only curious.",technical,low,the app freezes on my phone,I am only curious
+"Hello team, my refund has not arrived. I need this today.",billing,high,my refund has not arrived,I need this today
+my profile details are not updating. this is affecting my work a bit.,account,medium,my profile details are not updating,this is affecting my work a bit
+"Hi, I get an error while saving data. let me know the status this week.",technical,medium,I get an error while saving data,let me know the status this week
+"Dear support, how do I use the report option. this is affecting my work a bit.",product,medium,how do I use the report option,this is affecting my work a bit
+"Hi, is there a mobile version of the product. kindly look into it soon.",product,medium,is there a mobile version of the product,kindly look into it soon
+can you add Tamil language support. kindly look into it soon.,product,medium,can you add Tamil language support,kindly look into it soon
+"Hello team, I get an error while saving data. whenever you have time.",technical,low,I get an error while saving data,whenever you have time
+the dashboard loads very slowly. I need this today.,technical,high,the dashboard loads very slowly,I need this today
+"Dear support, someone else accessed my account. our whole team is blocked.",account,high,someone else accessed my account,our whole team is blocked
+is there a mobile version of the product. kindly resolve this in a few days.,product,medium,is there a mobile version of the product,kindly resolve this in a few days
+can you add Tamil language support. please look into it.,product,medium,can you add Tamil language support,please look into it
+"Hello team, my refund has not arrived. I have been waiting since yesterday.",billing,medium,my refund has not arrived,I have been waiting since yesterday
+"Hi, the invoice amount is wrong. we are blocked and cannot work.",billing,high,the invoice amount is wrong,we are blocked and cannot work
+"Dear support, can you add Tamil language support. please resolve it this week.",product,medium,can you add Tamil language support,please resolve it this week
+"Dear support, I want to cancel my subscription and get my money back. kindly check and let me know.",billing,medium,I want to cancel my subscription and get my money back,kindly check and let me know
+"Hello team, the discount was not applied to my bill. no rush.",billing,low,the discount was not applied to my bill,no rush
+"Dear support, the app crashes when I open it. it is affecting my work.",technical,medium,the app crashes when I open it,it is affecting my work
+"Hi, I get an error while saving data. kindly resolve this in a few days.",technical,medium,I get an error while saving data,kindly resolve this in a few days
+"Hello team, the export button does nothing. just curious.",technical,low,the export button does nothing,just curious
+"Dear support, notifications are not coming. I am only curious.",technical,low,notifications are not coming,I am only curious
+"Hi, I want to cancel my subscription and get my money back. please check soon.",billing,medium,I want to cancel my subscription and get my money back,please check soon
+"Hello team, the invoice amount is wrong. kindly check and let me know.",billing,medium,the invoice amount is wrong,kindly check and let me know
+what is the difference between the plans. this is a serious problem.,product,high,what is the difference between the plans,this is a serious problem
+"Hello team, can you add Tamil language support. I am only curious.",product,low,can you add Tamil language support,I am only curious
+"Hello team, I want to cancel my subscription and get my money back. not a big problem for now.",billing,low,I want to cancel my subscription and get my money back,not a big problem for now
+"Hello team, the export button does nothing. not a big problem for now.",technical,low,the export button does nothing,not a big problem for now
+"Hello team, does the premium plan support team members. we are losing customers because of this.",product,high,does the premium plan support team members,we are losing customers because of this
+"Hi, I get an error while saving data. it can wait.",technical,low,I get an error while saving data,it can wait
+I want to change my registered email. I need this resolved today.,account,high,I want to change my registered email,I need this resolved today
+"what is the difference between the plans. please act now, it is critical.",product,high,what is the difference between the plans,"please act now, it is critical"
+"Hi, does the premium plan support team members. kindly resolve this in a few days.",product,medium,does the premium plan support team members,kindly resolve this in a few days
+"Dear support, notifications are not coming. kindly check and let me know.",technical,medium,notifications are not coming,kindly check and let me know
+"Hi, I want to cancel my subscription and get my money back. kindly resolve this in a few days.",billing,medium,I want to cancel my subscription and get my money back,kindly resolve this in a few days
+"payment failed but money was deducted. please act now, it is critical.",billing,high,payment failed but money was deducted,"please act now, it is critical"
+"Dear support, I want to delete my account. whenever you have time.",account,low,I want to delete my account,whenever you have time
+my refund has not arrived. I am only curious.,billing,low,my refund has not arrived,I am only curious
+"Dear support, how do I use the report option. this is urgent.",product,high,how do I use the report option,this is urgent
+"Dear support, does the premium plan support team members. fix this immediately.",product,high,does the premium plan support team members,fix this immediately
+I get an error while saving data. just a small suggestion.,technical,low,I get an error while saving data,just a small suggestion
+"Dear support, my profile details are not updating. let me know the status this week.",account,medium,my profile details are not updating,let me know the status this week
+the dashboard loads very slowly. I have been waiting since yesterday.,technical,medium,the dashboard loads very slowly,I have been waiting since yesterday
+"Dear support, payment failed but money was deducted. take your time with this.",billing,low,payment failed but money was deducted,take your time with this
+"Dear support, there is an unknown charge on my card. I am only curious.",billing,low,there is an unknown charge on my card,I am only curious
+"Hi, I need a GST invoice for my payment. it is critical for us today.",billing,high,I need a GST invoice for my payment,it is critical for us today
+"Dear support, do you offer a free trial. whenever you have time.",product,low,do you offer a free trial,whenever you have time
+"Dear support, is there a mobile version of the product. please resolve it this week.",product,medium,is there a mobile version of the product,please resolve it this week
+"Hello team, I need a GST invoice for my payment. no hurry.",billing,low,I need a GST invoice for my payment,no hurry
+the invoice amount is wrong. it is critical for us today.,billing,high,the invoice amount is wrong,it is critical for us today
+"Hello team, does the premium plan support team members. our whole team is blocked.",product,high,does the premium plan support team members,our whole team is blocked
+"Hello team, my account is locked. I need this resolved today.",account,high,my account is locked,I need this resolved today
+"Hi, does the premium plan support team members. this is urgent.",product,high,does the premium plan support team members,this is urgent
+"Dear support, I want to delete my account. it is affecting my work.",account,medium,I want to delete my account,it is affecting my work
+"Hi, someone else accessed my account. let me know the status this week.",account,medium,someone else accessed my account,let me know the status this week
+"Hi, can you add Tamil language support. I am waiting for your reply.",product,medium,can you add Tamil language support,I am waiting for your reply
+I cannot log in to my account. take your time with this.,account,low,I cannot log in to my account,take your time with this
+"Hello team, what is the difference between the plans. this is urgent.",product,high,what is the difference between the plans,this is urgent
+"Hi, I need a GST invoice for my payment. we are blocked and cannot work.",billing,high,I need a GST invoice for my payment,we are blocked and cannot work
+"Hello team, how do I use the report option. please act now, it is critical.",product,high,how do I use the report option,"please act now, it is critical"
+"Hi, the website shows a server error. this is a serious problem.",technical,high,the website shows a server error,this is a serious problem
+"Hi, there is an unknown charge on my card. I am waiting for your reply.",billing,medium,there is an unknown charge on my card,I am waiting for your reply
+"Hi, I would like a dark mode feature. take your time.",product,low,I would like a dark mode feature,take your time
+OTP is not coming during sign in. we are blocked and cannot work.,account,high,OTP is not coming during sign in,we are blocked and cannot work
+"I need a GST invoice for my payment. please act now, it is critical.",billing,high,I need a GST invoice for my payment,"please act now, it is critical"
+"Hello team, I want to delete my account. it can wait.",account,low,I want to delete my account,it can wait
+"Hi, I would like a dark mode feature. it can wait.",product,low,I would like a dark mode feature,it can wait
+there is an unknown charge on my card. take your time with this.,billing,low,there is an unknown charge on my card,take your time with this
+I want to delete my account. I am waiting for your reply.,account,medium,I want to delete my account,I am waiting for your reply
+"Dear support, I want to delete my account. fix this immediately.",account,high,I want to delete my account,fix this immediately
+"Dear support, my refund has not arrived. whenever you have time.",billing,low,my refund has not arrived,whenever you have time
+"Hi, the invoice amount is wrong. this is a serious problem.",billing,high,the invoice amount is wrong,this is a serious problem
+"Hi, password reset email is not received. this is very serious.",account,high,password reset email is not received,this is very serious
+"Dear support, I was charged twice this month. take your time.",billing,low,I was charged twice this month,take your time
+"Dear support, I want to delete my account. I am only curious.",account,low,I want to delete my account,I am only curious
+"Hi, file upload is not working. no rush.",technical,low,file upload is not working,no rush
+"Hello team, file upload is not working. I am waiting for your reply.",technical,medium,file upload is not working,I am waiting for your reply
+"Dear support, does the premium plan support team members. kindly look into it soon.",product,medium,does the premium plan support team members,kindly look into it soon
+"Dear support, password reset email is not received. please look into it.",account,medium,password reset email is not received,please look into it
+"Hello team, someone else accessed my account. this is a serious problem.",account,high,someone else accessed my account,this is a serious problem
+"Hello team, my refund has not arrived. reply whenever you have time.",billing,low,my refund has not arrived,reply whenever you have time
+"Hello team, the invoice amount is wrong. this is urgent.",billing,high,the invoice amount is wrong,this is urgent
+"Dear support, can you add Tamil language support. please act now, it is critical.",product,high,can you add Tamil language support,"please act now, it is critical"
+"Dear support, my refund has not arrived. no hurry.",billing,low,my refund has not arrived,no hurry
+"Hello team, file upload is not working. just a small suggestion.",technical,low,file upload is not working,just a small suggestion
+OTP is not coming during sign in. just a small suggestion.,account,low,OTP is not coming during sign in,just a small suggestion
+"Dear support, I want to delete my account. please fix immediately.",account,high,I want to delete my account,please fix immediately
+file upload is not working. this is affecting my work a bit.,technical,medium,file upload is not working,this is affecting my work a bit
+"Hello team, I want to change my registered email. kindly resolve this in a few days.",account,medium,I want to change my registered email,kindly resolve this in a few days
+I would like a dark mode feature. please update me on the status.,product,medium,I would like a dark mode feature,please update me on the status
+"Hello team, the website shows a server error. kindly check and let me know.",technical,medium,the website shows a server error,kindly check and let me know
+is there a mobile version of the product. take your time with this.,product,low,is there a mobile version of the product,take your time with this
+"Hello team, OTP is not coming during sign in. no hurry.",account,low,OTP is not coming during sign in,no hurry
+I want to change my registered email. we are blocked and cannot work.,account,high,I want to change my registered email,we are blocked and cannot work
+"Hi, the invoice amount is wrong. please check this in a few days.",billing,medium,the invoice amount is wrong,please check this in a few days
+notifications are not coming. kindly look into it soon.,technical,medium,notifications are not coming,kindly look into it soon
+"Hi, I cannot log in to my account. please fix immediately.",account,high,I cannot log in to my account,please fix immediately
+password reset email is not received. it can wait.,account,low,password reset email is not received,it can wait
+"Hello team, my refund has not arrived. please check this in a few days.",billing,medium,my refund has not arrived,please check this in a few days
+"Dear support, the discount was not applied to my bill. whenever you have time.",billing,low,the discount was not applied to my bill,whenever you have time
+"Hello team, I want to change my registered email. I am waiting for your reply.",account,medium,I want to change my registered email,I am waiting for your reply
+"Hi, there is an unknown charge on my card. no rush.",billing,low,there is an unknown charge on my card,no rush
+"Hello team, there is an unknown charge on my card. it is critical for us today.",billing,high,there is an unknown charge on my card,it is critical for us today
+"Dear support, payment failed but money was deducted. let me know the status this week.",billing,medium,payment failed but money was deducted,let me know the status this week
+"Hello team, what is the difference between the plans. just a small suggestion.",product,low,what is the difference between the plans,just a small suggestion
+"Dear support, the app crashes when I open it. just a small suggestion.",technical,low,the app crashes when I open it,just a small suggestion
+"Hello team, the invoice amount is wrong. there is no rush at all.",billing,low,the invoice amount is wrong,there is no rush at all
+"Hello team, does the premium plan support team members. please fix immediately.",product,high,does the premium plan support team members,please fix immediately
+"Hello team, there is an unknown charge on my card. no hurry.",billing,low,there is an unknown charge on my card,no hurry
+"Hello team, can the product integrate with Google Sheets. take your time with this.",product,low,can the product integrate with Google Sheets,take your time with this
+"Hi, I was charged twice this month. I need this resolved today.",billing,high,I was charged twice this month,I need this resolved today
+"Dear support, file upload is not working. whenever you have time.",technical,low,file upload is not working,whenever you have time
+"Hi, the discount was not applied to my bill. I need this today.",billing,high,the discount was not applied to my bill,I need this today
+notifications are not coming. we are losing customers because of this.,technical,high,notifications are not coming,we are losing customers because of this
+"Dear support, the website shows a server error. please act now, it is critical.",technical,high,the website shows a server error,"please act now, it is critical"
+"Hi, my account is locked. please resolve it this week.",account,medium,my account is locked,please resolve it this week
+"Dear support, I would like a dark mode feature. just curious.",product,low,I would like a dark mode feature,just curious
+"Hi, the app freezes on my phone. please act now, it is critical.",technical,high,the app freezes on my phone,"please act now, it is critical"
+"Hello team, file upload is not working. no hurry.",technical,low,file upload is not working,no hurry
+"Hi, what is the difference between the plans. kindly look into it soon.",product,medium,what is the difference between the plans,kindly look into it soon
+payment failed but money was deducted. I have been waiting since yesterday.,billing,medium,payment failed but money was deducted,I have been waiting since yesterday
+"Dear support, the dashboard loads very slowly. take your time with this.",technical,low,the dashboard loads very slowly,take your time with this
+"Dear support, what is the difference between the plans. please update me on the status.",product,medium,what is the difference between the plans,please update me on the status
+"Dear support, I get an error while saving data. reply whenever you have time.",technical,low,I get an error while saving data,reply whenever you have time
+"Dear support, I want to cancel my subscription and get my money back. I need this resolved today.",billing,high,I want to cancel my subscription and get my money back,I need this resolved today
+"Hello team, do you offer a free trial. not a big problem for now.",product,low,do you offer a free trial,not a big problem for now
+"Hello team, is there a mobile version of the product. please look into it.",product,medium,is there a mobile version of the product,please look into it
+"Hi, is there a mobile version of the product. we are blocked and cannot work.",product,high,is there a mobile version of the product,we are blocked and cannot work
+"Hi, I cannot log in to my account. I am only curious.",account,low,I cannot log in to my account,I am only curious
+"Dear support, is there a mobile version of the product. not a big problem for now.",product,low,is there a mobile version of the product,not a big problem for now
+can the product integrate with Google Sheets. reply whenever you have time.,product,low,can the product integrate with Google Sheets,reply whenever you have time
+"Hi, I was charged twice this month. fix this immediately.",billing,high,I was charged twice this month,fix this immediately
+"Hello team, I cannot log in to my account. I am waiting for your reply.",account,medium,I cannot log in to my account,I am waiting for your reply
+the export button does nothing. just a small suggestion.,technical,low,the export button does nothing,just a small suggestion
+how do I use the report option. this is very serious.,product,high,how do I use the report option,this is very serious
+the app crashes when I open it. kindly look into it soon.,technical,medium,the app crashes when I open it,kindly look into it soon
+"Hi, I need a GST invoice for my payment. reply whenever you have time.",billing,low,I need a GST invoice for my payment,reply whenever you have time
+"Dear support, how do I use the report option. it can wait.",product,low,how do I use the report option,it can wait
+"Hi, does the premium plan support team members. I am waiting for your reply.",product,medium,does the premium plan support team members,I am waiting for your reply
+"Hi, I want to delete my account. please update me on the status.",account,medium,I want to delete my account,please update me on the status
+"Hi, the discount was not applied to my bill. urgent help needed.",billing,high,the discount was not applied to my bill,urgent help needed
+"Dear support, I would like a dark mode feature. we are blocked and cannot work.",product,high,I would like a dark mode feature,we are blocked and cannot work
+"Dear support, the app crashes when I open it. not a big problem for now.",technical,low,the app crashes when I open it,not a big problem for now
+"Hi, my profile details are not updating. this is very serious.",account,high,my profile details are not updating,this is very serious
+"Hello team, my account is locked. soon would be helpful.",account,medium,my account is locked,soon would be helpful
+"Hello team, payment failed but money was deducted. this is affecting my work a bit.",billing,medium,payment failed but money was deducted,this is affecting my work a bit
+"Hello team, I get an error while saving data. kindly look into it soon.",technical,medium,I get an error while saving data,kindly look into it soon
+"Dear support, does the premium plan support team members. this is affecting my work a bit.",product,medium,does the premium plan support team members,this is affecting my work a bit
+"Hello team, my profile details are not updating. it is not a big problem.",account,low,my profile details are not updating,it is not a big problem
+"Hello team, I want to delete my account. please look into it.",account,medium,I want to delete my account,please look into it
+"Hi, do you offer a free trial. I have been waiting since yesterday.",product,medium,do you offer a free trial,I have been waiting since yesterday
+file upload is not working. please check this in a few days.,technical,medium,file upload is not working,please check this in a few days
+"Dear support, I get an error while saving data. soon would be helpful.",technical,medium,I get an error while saving data,soon would be helpful
+"Dear support, OTP is not coming during sign in. this is only a suggestion.",account,low,OTP is not coming during sign in,this is only a suggestion
+"Dear support, there is an unknown charge on my card. this is affecting my work a bit.",billing,medium,there is an unknown charge on my card,this is affecting my work a bit
+"someone else accessed my account. emergency, respond immediately.",account,high,someone else accessed my account,"emergency, respond immediately"
+"Hi, there is an unknown charge on my card. I have been waiting since yesterday.",billing,medium,there is an unknown charge on my card,I have been waiting since yesterday
+"Hello team, is there a mobile version of the product. take your time.",product,low,is there a mobile version of the product,take your time
+there is an unknown charge on my card. our whole team is blocked.,billing,high,there is an unknown charge on my card,our whole team is blocked
+my refund has not arrived. just a small suggestion.,billing,low,my refund has not arrived,just a small suggestion
+"Hi, payment failed but money was deducted. please resolve it this week.",billing,medium,payment failed but money was deducted,please resolve it this week
+"Hi, is there a mobile version of the product. I am waiting for your reply.",product,medium,is there a mobile version of the product,I am waiting for your reply
+the export button does nothing. it can wait.,technical,low,the export button does nothing,it can wait
+"Hello team, does the premium plan support team members. this is only a suggestion.",product,low,does the premium plan support team members,this is only a suggestion
+"Hello team, does the premium plan support team members. I need this today.",product,high,does the premium plan support team members,I need this today
+password reset email is not received. please resolve it this week.,account,medium,password reset email is not received,please resolve it this week
+payment failed but money was deducted. fix this immediately.,billing,high,payment failed but money was deducted,fix this immediately
+my profile details are not updating. it is critical for us today.,account,high,my profile details are not updating,it is critical for us today
+"Hello team, the website shows a server error. just curious.",technical,low,the website shows a server error,just curious
+"Dear support, do you offer a free trial. please resolve it this week.",product,medium,do you offer a free trial,please resolve it this week
+"Dear support, I get an error while saving data. I need this today.",technical,high,I get an error while saving data,I need this today
+"Hello team, what is the difference between the plans. no hurry.",product,low,what is the difference between the plans,no hurry
+"Hello team, I get an error while saving data. this is urgent.",technical,high,I get an error while saving data,this is urgent
+"Hello team, OTP is not coming during sign in. I need this today.",account,high,OTP is not coming during sign in,I need this today
+"Dear support, the app crashes when I open it. please act now, it is critical.",technical,high,the app crashes when I open it,"please act now, it is critical"
+"Dear support, the website shows a server error. we are blocked and cannot work.",technical,high,the website shows a server error,we are blocked and cannot work
+"Hi, I was charged twice this month. this is urgent.",billing,high,I was charged twice this month,this is urgent
+the app crashes when I open it. please update me on the status.,technical,medium,the app crashes when I open it,please update me on the status
+"Dear support, do you offer a free trial. please act now, it is critical.",product,high,do you offer a free trial,"please act now, it is critical"
+"Dear support, the dashboard loads very slowly. it is critical for us today.",technical,high,the dashboard loads very slowly,it is critical for us today
+"Hi, what is the difference between the plans. reply whenever you have time.",product,low,what is the difference between the plans,reply whenever you have time
+"Dear support, can you add Tamil language support. kindly resolve this in a few days.",product,medium,can you add Tamil language support,kindly resolve this in a few days
+"Hi, my profile details are not updating. this is urgent.",account,high,my profile details are not updating,this is urgent
+"Dear support, I want to delete my account. let me know the status this week.",account,medium,I want to delete my account,let me know the status this week
+"Hello team, my account is locked. I have been waiting since yesterday.",account,medium,my account is locked,I have been waiting since yesterday
+I want to cancel my subscription and get my money back. this is very serious.,billing,high,I want to cancel my subscription and get my money back,this is very serious
+"Hello team, file upload is not working. just curious.",technical,low,file upload is not working,just curious
+"Hi, the invoice amount is wrong. it can wait.",billing,low,the invoice amount is wrong,it can wait
+"Hi, I want to change my registered email. there is no rush at all.",account,low,I want to change my registered email,there is no rush at all
+I get an error while saving data. kindly check and let me know.,technical,medium,I get an error while saving data,kindly check and let me know
+I cannot log in to my account. it can wait.,account,low,I cannot log in to my account,it can wait
+"Hello team, the invoice amount is wrong. urgent help needed.",billing,high,the invoice amount is wrong,urgent help needed
+"Hi, do you offer a free trial. no hurry.",product,low,do you offer a free trial,no hurry
+"Hi, I want to cancel my subscription and get my money back. it is critical for us today.",billing,high,I want to cancel my subscription and get my money back,it is critical for us today
+I want to change my registered email. please resolve it this week.,account,medium,I want to change my registered email,please resolve it this week
+the website shows a server error. not a big problem for now.,technical,low,the website shows a server error,not a big problem for now
+"Dear support, there is an unknown charge on my card. it can wait.",billing,low,there is an unknown charge on my card,it can wait
+"Hello team, my refund has not arrived. soon would be helpful.",billing,medium,my refund has not arrived,soon would be helpful
+"Hi, payment failed but money was deducted. we are losing customers because of this.",billing,high,payment failed but money was deducted,we are losing customers because of this
+"Hi, I need a GST invoice for my payment. urgent help needed.",billing,high,I need a GST invoice for my payment,urgent help needed
+does the premium plan support team members. please update me on the status.,product,medium,does the premium plan support team members,please update me on the status
+"Hello team, I need a GST invoice for my payment. this is only a suggestion.",billing,low,I need a GST invoice for my payment,this is only a suggestion
+"Hi, can the product integrate with Google Sheets. emergency, respond immediately.",product,high,can the product integrate with Google Sheets,"emergency, respond immediately"
+"Hello team, my profile details are not updating. it is affecting my work.",account,medium,my profile details are not updating,it is affecting my work
+"Hello team, the dashboard loads very slowly. just a small suggestion.",technical,low,the dashboard loads very slowly,just a small suggestion
+does the premium plan support team members. reply whenever you have time.,product,low,does the premium plan support team members,reply whenever you have time
+"Dear support, the app crashes when I open it. no rush.",technical,low,the app crashes when I open it,no rush
+"Hi, the dashboard loads very slowly. take your time.",technical,low,the dashboard loads very slowly,take your time
+what is the difference between the plans. there is no rush at all.,product,low,what is the difference between the plans,there is no rush at all
+"Hello team, the app crashes when I open it. our whole team is blocked.",technical,high,the app crashes when I open it,our whole team is blocked
+"Hello team, file upload is not working. please fix immediately.",technical,high,file upload is not working,please fix immediately
+"Hello team, payment failed but money was deducted. I am only curious.",billing,low,payment failed but money was deducted,I am only curious
+"Hi, I was charged twice this month. no rush.",billing,low,I was charged twice this month,no rush
+"Dear support, I get an error while saving data. emergency, respond immediately.",technical,high,I get an error while saving data,"emergency, respond immediately"
+"Hello team, I want to cancel my subscription and get my money back. I am waiting for your reply.",billing,medium,I want to cancel my subscription and get my money back,I am waiting for your reply
+"my profile details are not updating. please act now, it is critical.",account,high,my profile details are not updating,"please act now, it is critical"
+"Dear support, can the product integrate with Google Sheets. this is a serious problem.",product,high,can the product integrate with Google Sheets,this is a serious problem
+I want to cancel my subscription and get my money back. please fix immediately.,billing,high,I want to cancel my subscription and get my money back,please fix immediately
+"Hi, OTP is not coming during sign in. this is very serious.",account,high,OTP is not coming during sign in,this is very serious
+the export button does nothing. please resolve it this week.,technical,medium,the export button does nothing,please resolve it this week
+"Hello team, I want to cancel my subscription and get my money back. we are losing customers because of this.",billing,high,I want to cancel my subscription and get my money back,we are losing customers because of this
+"Hi, I get an error while saving data. please check soon.",technical,medium,I get an error while saving data,please check soon
+"Hi, how do I use the report option. please fix immediately.",product,high,how do I use the report option,please fix immediately
+"Hello team, how do I use the report option. let me know the status this week.",product,medium,how do I use the report option,let me know the status this week
+"Hello team, the dashboard loads very slowly. whenever you have time.",technical,low,the dashboard loads very slowly,whenever you have time
+"Dear support, my refund has not arrived. it is not a big problem.",billing,low,my refund has not arrived,it is not a big problem
+"Hello team, can the product integrate with Google Sheets. it can wait.",product,low,can the product integrate with Google Sheets,it can wait
+"Dear support, the app freezes on my phone. it can wait.",technical,low,the app freezes on my phone,it can wait
+my profile details are not updating. I need this today.,account,high,my profile details are not updating,I need this today
+"Hi, the export button does nothing. soon would be helpful.",technical,medium,the export button does nothing,soon would be helpful
+"Hi, there is an unknown charge on my card. please update me on the status.",billing,medium,there is an unknown charge on my card,please update me on the status
+"Hello team, password reset email is not received. I have been waiting since yesterday.",account,medium,password reset email is not received,I have been waiting since yesterday
+there is an unknown charge on my card. this is very serious.,billing,high,there is an unknown charge on my card,this is very serious
+"Dear support, payment failed but money was deducted. not a big problem for now.",billing,low,payment failed but money was deducted,not a big problem for now
+"Hi, payment failed but money was deducted. urgent help needed.",billing,high,payment failed but money was deducted,urgent help needed
+"Hi, does the premium plan support team members. kindly check and let me know.",product,medium,does the premium plan support team members,kindly check and let me know
+"Hi, OTP is not coming during sign in. reply whenever you have time.",account,low,OTP is not coming during sign in,reply whenever you have time
+"Hello team, how do I use the report option. it is critical for us today.",product,high,how do I use the report option,it is critical for us today
+"Dear support, I want to cancel my subscription and get my money back. please look into it.",billing,medium,I want to cancel my subscription and get my money back,please look into it
+"Dear support, I was charged twice this month. it can wait.",billing,low,I was charged twice this month,it can wait
+"Dear support, I cannot log in to my account. please check this in a few days.",account,medium,I cannot log in to my account,please check this in a few days
+"Dear support, the invoice amount is wrong. please update me on the status.",billing,medium,the invoice amount is wrong,please update me on the status
+I was charged twice this month. I am only curious.,billing,low,I was charged twice this month,I am only curious
+"Dear support, the app freezes on my phone. please resolve it this week.",technical,medium,the app freezes on my phone,please resolve it this week
+"Dear support, I want to change my registered email. this is a serious problem.",account,high,I want to change my registered email,this is a serious problem
+"Hi, is there a mobile version of the product. we are losing customers because of this.",product,high,is there a mobile version of the product,we are losing customers because of this
+"Hi, do you offer a free trial. this is only a suggestion.",product,low,do you offer a free trial,this is only a suggestion
+the dashboard loads very slowly. kindly look into it soon.,technical,medium,the dashboard loads very slowly,kindly look into it soon
+"Hello team, the dashboard loads very slowly. urgent help needed.",technical,high,the dashboard loads very slowly,urgent help needed
+"Dear support, I was charged twice this month. please update me on the status.",billing,medium,I was charged twice this month,please update me on the status
+"Hello team, can you add Tamil language support. kindly check and let me know.",product,medium,can you add Tamil language support,kindly check and let me know
+"Hi, someone else accessed my account. urgent help needed.",account,high,someone else accessed my account,urgent help needed
+I want to delete my account. I have been waiting since yesterday.,account,medium,I want to delete my account,I have been waiting since yesterday
+"Dear support, is there a mobile version of the product. I need this today.",product,high,is there a mobile version of the product,I need this today
+the app crashes when I open it. just curious.,technical,low,the app crashes when I open it,just curious
+I get an error while saving data. please fix immediately.,technical,high,I get an error while saving data,please fix immediately
+can you add Tamil language support. soon would be helpful.,product,medium,can you add Tamil language support,soon would be helpful
+the website shows a server error. we are losing customers because of this.,technical,high,the website shows a server error,we are losing customers because of this
+password reset email is not received. please check this in a few days.,account,medium,password reset email is not received,please check this in a few days
+"Hi, password reset email is not received. I need this today.",account,high,password reset email is not received,I need this today
+"Hello team, can you add Tamil language support. please check this in a few days.",product,medium,can you add Tamil language support,please check this in a few days
+"Hi, file upload is not working. there is no rush at all.",technical,low,file upload is not working,there is no rush at all
+"Hello team, the discount was not applied to my bill. emergency, respond immediately.",billing,high,the discount was not applied to my bill,"emergency, respond immediately"
+"Dear support, my profile details are not updating. please look into it.",account,medium,my profile details are not updating,please look into it
+"Hi, there is an unknown charge on my card. please resolve it this week.",billing,medium,there is an unknown charge on my card,please resolve it this week
+file upload is not working. please update me on the status.,technical,medium,file upload is not working,please update me on the status
+the website shows a server error. please look into it.,technical,medium,the website shows a server error,please look into it
+"Dear support, I want to delete my account. urgent help needed.",account,high,I want to delete my account,urgent help needed
+I want to cancel my subscription and get my money back. we are blocked and cannot work.,billing,high,I want to cancel my subscription and get my money back,we are blocked and cannot work
+I was charged twice this month. I have been waiting since yesterday.,billing,medium,I was charged twice this month,I have been waiting since yesterday
+"Dear support, can you add Tamil language support. I need this today.",product,high,can you add Tamil language support,I need this today
+"Dear support, someone else accessed my account. it can wait.",account,low,someone else accessed my account,it can wait
+"Hello team, the app crashes when I open it. we are losing customers because of this.",technical,high,the app crashes when I open it,we are losing customers because of this
+someone else accessed my account. kindly resolve this in a few days.,account,medium,someone else accessed my account,kindly resolve this in a few days
+"Hello team, notifications are not coming. fix this immediately.",technical,high,notifications are not coming,fix this immediately
+"Hello team, my refund has not arrived. let me know the status this week.",billing,medium,my refund has not arrived,let me know the status this week
+"Hi, the discount was not applied to my bill. please check this in a few days.",billing,medium,the discount was not applied to my bill,please check this in a few days
+"Hi, I would like a dark mode feature. I am only curious.",product,low,I would like a dark mode feature,I am only curious
+"Hi, do you offer a free trial. I need this today.",product,high,do you offer a free trial,I need this today
+"Dear support, the discount was not applied to my bill. kindly check and let me know.",billing,medium,the discount was not applied to my bill,kindly check and let me know
+"Dear support, can the product integrate with Google Sheets. not a big problem for now.",product,low,can the product integrate with Google Sheets,not a big problem for now
+"Hi, I cannot log in to my account. please resolve it this week.",account,medium,I cannot log in to my account,please resolve it this week
+"Hello team, the app crashes when I open it. this is only a suggestion.",technical,low,the app crashes when I open it,this is only a suggestion
+"Dear support, can the product integrate with Google Sheets. take your time.",product,low,can the product integrate with Google Sheets,take your time
+I was charged twice this month. not a big problem for now.,billing,low,I was charged twice this month,not a big problem for now
+"Hi, password reset email is not received. kindly look into it soon.",account,medium,password reset email is not received,kindly look into it soon
+"Dear support, can you add Tamil language support. it is not a big problem.",product,low,can you add Tamil language support,it is not a big problem
+"Hi, the export button does nothing. this is only a suggestion.",technical,low,the export button does nothing,this is only a suggestion
+"Hello team, OTP is not coming during sign in. this is affecting my work a bit.",account,medium,OTP is not coming during sign in,this is affecting my work a bit
+"Hi, my profile details are not updating. please fix immediately.",account,high,my profile details are not updating,please fix immediately
+"Hi, the app freezes on my phone. please fix immediately.",technical,high,the app freezes on my phone,please fix immediately
+I would like a dark mode feature. it is affecting my work.,product,medium,I would like a dark mode feature,it is affecting my work
+"Dear support, I cannot log in to my account. this is affecting my work a bit.",account,medium,I cannot log in to my account,this is affecting my work a bit
+password reset email is not received. please update me on the status.,account,medium,password reset email is not received,please update me on the status
+"Hello team, I want to cancel my subscription and get my money back. it is affecting my work.",billing,medium,I want to cancel my subscription and get my money back,it is affecting my work
+"Hello team, file upload is not working. not a big problem for now.",technical,low,file upload is not working,not a big problem for now
+"Dear support, the website shows a server error. kindly resolve this in a few days.",technical,medium,the website shows a server error,kindly resolve this in a few days
+"Hello team, I cannot log in to my account. I need this today.",account,high,I cannot log in to my account,I need this today
+"Hello team, my account is locked. this is very serious.",account,high,my account is locked,this is very serious
+"Hi, can the product integrate with Google Sheets. kindly look into it soon.",product,medium,can the product integrate with Google Sheets,kindly look into it soon
+"Hello team, password reset email is not received. please check soon.",account,medium,password reset email is not received,please check soon
+the website shows a server error. it can wait.,technical,low,the website shows a server error,it can wait
+"Dear support, the app crashes when I open it. take your time with this.",technical,low,the app crashes when I open it,take your time with this
+the website shows a server error. there is no rush at all.,technical,low,the website shows a server error,there is no rush at all
+"Hi, my refund has not arrived. this is only a suggestion.",billing,low,my refund has not arrived,this is only a suggestion
+"Hi, what is the difference between the plans. it can wait.",product,low,what is the difference between the plans,it can wait
+"Hello team, I would like a dark mode feature. we are losing customers because of this.",product,high,I would like a dark mode feature,we are losing customers because of this
+"Hi, the dashboard loads very slowly. I am only curious.",technical,low,the dashboard loads very slowly,I am only curious
+"Hi, I want to change my registered email. soon would be helpful.",account,medium,I want to change my registered email,soon would be helpful
+"Hello team, my profile details are not updating. it can wait.",account,low,my profile details are not updating,it can wait
+"Hello team, notifications are not coming. no rush.",technical,low,notifications are not coming,no rush
+"Hello team, the invoice amount is wrong. just curious.",billing,low,the invoice amount is wrong,just curious
+the website shows a server error. take your time with this.,technical,low,the website shows a server error,take your time with this
+"Dear support, notifications are not coming. it is critical for us today.",technical,high,notifications are not coming,it is critical for us today
+"Hello team, notifications are not coming. this is affecting my work a bit.",technical,medium,notifications are not coming,this is affecting my work a bit
+"Hello team, do you offer a free trial. soon would be helpful.",product,medium,do you offer a free trial,soon would be helpful
+"Hello team, the invoice amount is wrong. we are losing customers because of this.",billing,high,the invoice amount is wrong,we are losing customers because of this
+"Hello team, someone else accessed my account. we are blocked and cannot work.",account,high,someone else accessed my account,we are blocked and cannot work
+"Hello team, does the premium plan support team members. it is affecting my work.",product,medium,does the premium plan support team members,it is affecting my work
+"Hi, do you offer a free trial. kindly check and let me know.",product,medium,do you offer a free trial,kindly check and let me know
+"Dear support, password reset email is not received. take your time with this.",account,low,password reset email is not received,take your time with this
+the dashboard loads very slowly. not a big problem for now.,technical,low,the dashboard loads very slowly,not a big problem for now
+I would like a dark mode feature. it is critical for us today.,product,high,I would like a dark mode feature,it is critical for us today
+"Hi, I would like a dark mode feature. I am waiting for your reply.",product,medium,I would like a dark mode feature,I am waiting for your reply
+I would like a dark mode feature. please look into it.,product,medium,I would like a dark mode feature,please look into it
+"Hi, I was charged twice this month. please act now, it is critical.",billing,high,I was charged twice this month,"please act now, it is critical"
+the website shows a server error. I have been waiting since yesterday.,technical,medium,the website shows a server error,I have been waiting since yesterday
+"Hi, I want to delete my account. please check this in a few days.",account,medium,I want to delete my account,please check this in a few days
+the app freezes on my phone. I need this resolved today.,technical,high,the app freezes on my phone,I need this resolved today
+"Hello team, my refund has not arrived. this is urgent.",billing,high,my refund has not arrived,this is urgent
+"Hi, someone else accessed my account. please fix immediately.",account,high,someone else accessed my account,please fix immediately
+"Hello team, payment failed but money was deducted. it can wait.",billing,low,payment failed but money was deducted,it can wait
+"Hello team, the website shows a server error. I am only curious.",technical,low,the website shows a server error,I am only curious
+the app freezes on my phone. just curious.,technical,low,the app freezes on my phone,just curious
+I want to change my registered email. not a big problem for now.,account,low,I want to change my registered email,not a big problem for now
+"Hello team, the discount was not applied to my bill. kindly resolve this in a few days.",billing,medium,the discount was not applied to my bill,kindly resolve this in a few days
+"Hello team, is there a mobile version of the product. this is urgent.",product,high,is there a mobile version of the product,this is urgent
+"Hello team, file upload is not working. urgent help needed.",technical,high,file upload is not working,urgent help needed
+"Hello team, I cannot log in to my account. I have been waiting since yesterday.",account,medium,I cannot log in to my account,I have been waiting since yesterday
+"Hello team, I get an error while saving data. no hurry.",technical,low,I get an error while saving data,no hurry
+do you offer a free trial. this is urgent.,product,high,do you offer a free trial,this is urgent
+"Hi, I cannot log in to my account. our whole team is blocked.",account,high,I cannot log in to my account,our whole team is blocked
+"Hi, I cannot log in to my account. please look into it.",account,medium,I cannot log in to my account,please look into it
+"Hi, can you add Tamil language support. this is a serious problem.",product,high,can you add Tamil language support,this is a serious problem
+"Hi, someone else accessed my account. please act now, it is critical.",account,high,someone else accessed my account,"please act now, it is critical"
+"Hello team, can the product integrate with Google Sheets. please check soon.",product,medium,can the product integrate with Google Sheets,please check soon
+"Hello team, payment failed but money was deducted. take your time.",billing,low,payment failed but money was deducted,take your time
+OTP is not coming during sign in. it is critical for us today.,account,high,OTP is not coming during sign in,it is critical for us today
+I would like a dark mode feature. please check this in a few days.,product,medium,I would like a dark mode feature,please check this in a few days
+"Hi, the discount was not applied to my bill. we are losing customers because of this.",billing,high,the discount was not applied to my bill,we are losing customers because of this
+does the premium plan support team members. no hurry.,product,low,does the premium plan support team members,no hurry
+I need a GST invoice for my payment. it can wait.,billing,low,I need a GST invoice for my payment,it can wait
+"Hello team, do you offer a free trial. this is very serious.",product,high,do you offer a free trial,this is very serious
+"Hello team, I was charged twice this month. kindly resolve this in a few days.",billing,medium,I was charged twice this month,kindly resolve this in a few days
+"Hi, I get an error while saving data. please act now, it is critical.",technical,high,I get an error while saving data,"please act now, it is critical"
+"Dear support, I need a GST invoice for my payment. just curious.",billing,low,I need a GST invoice for my payment,just curious
+"Dear support, my account is locked. emergency, respond immediately.",account,high,my account is locked,"emergency, respond immediately"
+notifications are not coming. let me know the status this week.,technical,medium,notifications are not coming,let me know the status this week
+can the product integrate with Google Sheets. please check this in a few days.,product,medium,can the product integrate with Google Sheets,please check this in a few days
+"Dear support, my profile details are not updating. please update me on the status.",account,medium,my profile details are not updating,please update me on the status
+"Dear support, I want to delete my account. this is urgent.",account,high,I want to delete my account,this is urgent
+"Dear support, OTP is not coming during sign in. it is affecting my work.",account,medium,OTP is not coming during sign in,it is affecting my work
+"Dear support, there is an unknown charge on my card. emergency, respond immediately.",billing,high,there is an unknown charge on my card,"emergency, respond immediately"
+"I want to cancel my subscription and get my money back. please act now, it is critical.",billing,high,I want to cancel my subscription and get my money back,"please act now, it is critical"
+"Dear support, my profile details are not updating. our whole team is blocked.",account,high,my profile details are not updating,our whole team is blocked
+the invoice amount is wrong. kindly resolve this in a few days.,billing,medium,the invoice amount is wrong,kindly resolve this in a few days
+"Hi, I want to change my registered email. I am only curious.",account,low,I want to change my registered email,I am only curious
+my account is locked. please fix immediately.,account,high,my account is locked,please fix immediately
+"Hello team, I get an error while saving data. please look into it.",technical,medium,I get an error while saving data,please look into it
+"Dear support, my account is locked. we are losing customers because of this.",account,high,my account is locked,we are losing customers because of this
+I was charged twice this month. please resolve it this week.,billing,medium,I was charged twice this month,please resolve it this week
+"Hi, the app crashes when I open it. please check this in a few days.",technical,medium,the app crashes when I open it,please check this in a few days
+password reset email is not received. let me know the status this week.,account,medium,password reset email is not received,let me know the status this week
+"Hello team, how do I use the report option. please update me on the status.",product,medium,how do I use the report option,please update me on the status
+"Hi, what is the difference between the plans. no rush.",product,low,what is the difference between the plans,no rush
+"Dear support, notifications are not coming. it is affecting my work.",technical,medium,notifications are not coming,it is affecting my work
+"Dear support, is there a mobile version of the product. this is a serious problem.",product,high,is there a mobile version of the product,this is a serious problem
+"Hi, the app crashes when I open it. this is very serious.",technical,high,the app crashes when I open it,this is very serious
+"file upload is not working. please act now, it is critical.",technical,high,file upload is not working,"please act now, it is critical"
+"I would like a dark mode feature. emergency, respond immediately.",product,high,I would like a dark mode feature,"emergency, respond immediately"
+"Dear support, there is an unknown charge on my card. fix this immediately.",billing,high,there is an unknown charge on my card,fix this immediately
+"Dear support, OTP is not coming during sign in. whenever you have time.",account,low,OTP is not coming during sign in,whenever you have time
+"Hello team, I want to cancel my subscription and get my money back. reply whenever you have time.",billing,low,I want to cancel my subscription and get my money back,reply whenever you have time
+"Hi, I would like a dark mode feature. there is no rush at all.",product,low,I would like a dark mode feature,there is no rush at all
+can the product integrate with Google Sheets. just a small suggestion.,product,low,can the product integrate with Google Sheets,just a small suggestion
+"Hi, the invoice amount is wrong. I need this resolved today.",billing,high,the invoice amount is wrong,I need this resolved today
+"Hello team, my profile details are not updating. reply whenever you have time.",account,low,my profile details are not updating,reply whenever you have time
+"Hi, my refund has not arrived. kindly check and let me know.",billing,medium,my refund has not arrived,kindly check and let me know
+"Hello team, is there a mobile version of the product. it can wait.",product,low,is there a mobile version of the product,it can wait
+the discount was not applied to my bill. this is only a suggestion.,billing,low,the discount was not applied to my bill,this is only a suggestion
+"Dear support, I cannot log in to my account. please update me on the status.",account,medium,I cannot log in to my account,please update me on the status
+"Dear support, the invoice amount is wrong. please fix immediately.",billing,high,the invoice amount is wrong,please fix immediately
+"Dear support, file upload is not working. please check soon.",technical,medium,file upload is not working,please check soon
+"Dear support, my profile details are not updating. just curious.",account,low,my profile details are not updating,just curious
+"Hi, payment failed but money was deducted. soon would be helpful.",billing,medium,payment failed but money was deducted,soon would be helpful
+"Hello team, my refund has not arrived. take your time.",billing,low,my refund has not arrived,take your time
+"Dear support, is there a mobile version of the product. reply whenever you have time.",product,low,is there a mobile version of the product,reply whenever you have time
+"Hello team, can the product integrate with Google Sheets. no hurry.",product,low,can the product integrate with Google Sheets,no hurry
+my account is locked. take your time.,account,low,my account is locked,take your time
+"Dear support, the app freezes on my phone. there is no rush at all.",technical,low,the app freezes on my phone,there is no rush at all
+"Dear support, file upload is not working. kindly check and let me know.",technical,medium,file upload is not working,kindly check and let me know
+"Hello team, I cannot log in to my account. it is not a big problem.",account,low,I cannot log in to my account,it is not a big problem
+"Hello team, I want to cancel my subscription and get my money back. please check this in a few days.",billing,medium,I want to cancel my subscription and get my money back,please check this in a few days
+"Dear support, the discount was not applied to my bill. let me know the status this week.",billing,medium,the discount was not applied to my bill,let me know the status this week
+how do I use the report option. take your time with this.,product,low,how do I use the report option,take your time with this
+"Dear support, OTP is not coming during sign in. our whole team is blocked.",account,high,OTP is not coming during sign in,our whole team is blocked
+"Hello team, there is an unknown charge on my card. kindly check and let me know.",billing,medium,there is an unknown charge on my card,kindly check and let me know
+"Dear support, the dashboard loads very slowly. I am waiting for your reply.",technical,medium,the dashboard loads very slowly,I am waiting for your reply
+"Dear support, do you offer a free trial. take your time with this.",product,low,do you offer a free trial,take your time with this
+"Dear support, the app freezes on my phone. it is critical for us today.",technical,high,the app freezes on my phone,it is critical for us today
+"Hello team, the invoice amount is wrong. take your time.",billing,low,the invoice amount is wrong,take your time
+"Hi, the export button does nothing. fix this immediately.",technical,high,the export button does nothing,fix this immediately
+"Hello team, can you add Tamil language support. reply whenever you have time.",product,low,can you add Tamil language support,reply whenever you have time
+"Hi, I want to change my registered email. I need this today.",account,high,I want to change my registered email,I need this today
+"Hi, password reset email is not received. not a big problem for now.",account,low,password reset email is not received,not a big problem for now
+"Hi, I get an error while saving data. we are blocked and cannot work.",technical,high,I get an error while saving data,we are blocked and cannot work
+"Dear support, the export button does nothing. I need this today.",technical,high,the export button does nothing,I need this today
+"Hi, my profile details are not updating. I have been waiting since yesterday.",account,medium,my profile details are not updating,I have been waiting since yesterday
+"Hello team, is there a mobile version of the product. fix this immediately.",product,high,is there a mobile version of the product,fix this immediately
+"Hi, OTP is not coming during sign in. I am waiting for your reply.",account,medium,OTP is not coming during sign in,I am waiting for your reply
+"Hi, what is the difference between the plans. please fix immediately.",product,high,what is the difference between the plans,please fix immediately
+"Dear support, payment failed but money was deducted. this is urgent.",billing,high,payment failed but money was deducted,this is urgent
+"Hello team, my account is locked. there is no rush at all.",account,low,my account is locked,there is no rush at all
+I want to change my registered email. it is not a big problem.,account,low,I want to change my registered email,it is not a big problem
+"Dear support, the invoice amount is wrong. this is only a suggestion.",billing,low,the invoice amount is wrong,this is only a suggestion
+"the dashboard loads very slowly. please act now, it is critical.",technical,high,the dashboard loads very slowly,"please act now, it is critical"
+"Dear support, password reset email is not received. kindly check and let me know.",account,medium,password reset email is not received,kindly check and let me know
+"Hi, can you add Tamil language support. urgent help needed.",product,high,can you add Tamil language support,urgent help needed
+"Dear support, I want to delete my account. kindly check and let me know.",account,medium,I want to delete my account,kindly check and let me know
+"Hello team, my refund has not arrived. kindly resolve this in a few days.",billing,medium,my refund has not arrived,kindly resolve this in a few days
+notifications are not coming. kindly resolve this in a few days.,technical,medium,notifications are not coming,kindly resolve this in a few days
+"Dear support, my account is locked. just curious.",account,low,my account is locked,just curious
+"Hi, I want to change my registered email. this is only a suggestion.",account,low,I want to change my registered email,this is only a suggestion
+"Dear support, the invoice amount is wrong. reply whenever you have time.",billing,low,the invoice amount is wrong,reply whenever you have time
+the export button does nothing. kindly check and let me know.,technical,medium,the export button does nothing,kindly check and let me know
+"Hello team, I would like a dark mode feature. it is not a big problem.",product,low,I would like a dark mode feature,it is not a big problem
+the export button does nothing. take your time with this.,technical,low,the export button does nothing,take your time with this
+"Dear support, the invoice amount is wrong. kindly look into it soon.",billing,medium,the invoice amount is wrong,kindly look into it soon
+"Hello team, the export button does nothing. we are losing customers because of this.",technical,high,the export button does nothing,we are losing customers because of this
+"Dear support, the app crashes when I open it. take your time.",technical,low,the app crashes when I open it,take your time
+the discount was not applied to my bill. this is affecting my work a bit.,billing,medium,the discount was not applied to my bill,this is affecting my work a bit
+the export button does nothing. I am waiting for your reply.,technical,medium,the export button does nothing,I am waiting for your reply
+"Dear support, I want to change my registered email. kindly look into it soon.",account,medium,I want to change my registered email,kindly look into it soon
+"Dear support, I want to delete my account. please act now, it is critical.",account,high,I want to delete my account,"please act now, it is critical"
+I want to change my registered email. please update me on the status.,account,medium,I want to change my registered email,please update me on the status
+"Hello team, someone else accessed my account. kindly check and let me know.",account,medium,someone else accessed my account,kindly check and let me know
+"Dear support, my refund has not arrived. this is very serious.",billing,high,my refund has not arrived,this is very serious
+"Dear support, the app crashes when I open it. it is critical for us today.",technical,high,the app crashes when I open it,it is critical for us today
+is there a mobile version of the product. soon would be helpful.,product,medium,is there a mobile version of the product,soon would be helpful
+"Hi, my profile details are not updating. I am waiting for your reply.",account,medium,my profile details are not updating,I am waiting for your reply
+"Hello team, someone else accessed my account. not a big problem for now.",account,low,someone else accessed my account,not a big problem for now
+"Hello team, my account is locked. please look into it.",account,medium,my account is locked,please look into it
+I want to cancel my subscription and get my money back. soon would be helpful.,billing,medium,I want to cancel my subscription and get my money back,soon would be helpful
+"Dear support, the invoice amount is wrong. I have been waiting since yesterday.",billing,medium,the invoice amount is wrong,I have been waiting since yesterday
+"Hello team, I was charged twice this month. this is very serious.",billing,high,I was charged twice this month,this is very serious
+"Dear support, notifications are not coming. it is not a big problem.",technical,low,notifications are not coming,it is not a big problem
+"Hi, my profile details are not updating. just a small suggestion.",account,low,my profile details are not updating,just a small suggestion
+"Hi, the app freezes on my phone. I am waiting for your reply.",technical,medium,the app freezes on my phone,I am waiting for your reply
+my refund has not arrived. this is a serious problem.,billing,high,my refund has not arrived,this is a serious problem
+"Hi, the discount was not applied to my bill. please act now, it is critical.",billing,high,the discount was not applied to my bill,"please act now, it is critical"
+"Hi, I would like a dark mode feature. kindly resolve this in a few days.",product,medium,I would like a dark mode feature,kindly resolve this in a few days
+what is the difference between the plans. I need this resolved today.,product,high,what is the difference between the plans,I need this resolved today
+"Dear support, file upload is not working. it is affecting my work.",technical,medium,file upload is not working,it is affecting my work
+"Hi, my profile details are not updating. not a big problem for now.",account,low,my profile details are not updating,not a big problem for now
+"Dear support, how do I use the report option. no rush.",product,low,how do I use the report option,no rush
+"Hi, my account is locked. kindly check and let me know.",account,medium,my account is locked,kindly check and let me know
+I want to change my registered email. take your time with this.,account,low,I want to change my registered email,take your time with this
+can you add Tamil language support. please update me on the status.,product,medium,can you add Tamil language support,please update me on the status
+"Dear support, I cannot log in to my account. let me know the status this week.",account,medium,I cannot log in to my account,let me know the status this week
+"Hello team, I need a GST invoice for my payment. this is a serious problem.",billing,high,I need a GST invoice for my payment,this is a serious problem
+"Hello team, I would like a dark mode feature. fix this immediately.",product,high,I would like a dark mode feature,fix this immediately
+"Hello team, I need a GST invoice for my payment. let me know the status this week.",billing,medium,I need a GST invoice for my payment,let me know the status this week
+"Hello team, payment failed but money was deducted. it is affecting my work.",billing,medium,payment failed but money was deducted,it is affecting my work
+"Hello team, the app freezes on my phone. no rush.",technical,low,the app freezes on my phone,no rush
+my refund has not arrived. we are blocked and cannot work.,billing,high,my refund has not arrived,we are blocked and cannot work
+"Dear support, I would like a dark mode feature. this is very serious.",product,high,I would like a dark mode feature,this is very serious
+"Dear support, password reset email is not received. emergency, respond immediately.",account,high,password reset email is not received,"emergency, respond immediately"
+"Hello team, I want to change my registered email. reply whenever you have time.",account,low,I want to change my registered email,reply whenever you have time
+the dashboard loads very slowly. we are blocked and cannot work.,technical,high,the dashboard loads very slowly,we are blocked and cannot work
+"Hi, my profile details are not updating. we are losing customers because of this.",account,high,my profile details are not updating,we are losing customers because of this
+"Hi, the export button does nothing. it is affecting my work.",technical,medium,the export button does nothing,it is affecting my work
+"Hello team, the website shows a server error. kindly look into it soon.",technical,medium,the website shows a server error,kindly look into it soon
+"Dear support, I get an error while saving data. fix this immediately.",technical,high,I get an error while saving data,fix this immediately
+"Hello team, I need a GST invoice for my payment. kindly check and let me know.",billing,medium,I need a GST invoice for my payment,kindly check and let me know
+"Dear support, I was charged twice this month. let me know the status this week.",billing,medium,I was charged twice this month,let me know the status this week
+"Hi, I cannot log in to my account. emergency, respond immediately.",account,high,I cannot log in to my account,"emergency, respond immediately"
+"Hi, I was charged twice this month. reply whenever you have time.",billing,low,I was charged twice this month,reply whenever you have time
+"Dear support, OTP is not coming during sign in. please check this in a few days.",account,medium,OTP is not coming during sign in,please check this in a few days
+"Dear support, I want to change my registered email. whenever you have time.",account,low,I want to change my registered email,whenever you have time
+can you add Tamil language support. no rush.,product,low,can you add Tamil language support,no rush
+"Hello team, the website shows a server error. whenever you have time.",technical,low,the website shows a server error,whenever you have time
+"Hi, OTP is not coming during sign in. I am only curious.",account,low,OTP is not coming during sign in,I am only curious
+"Hi, I get an error while saving data. take your time.",technical,low,I get an error while saving data,take your time
+my account is locked. our whole team is blocked.,account,high,my account is locked,our whole team is blocked
+"Hello team, there is an unknown charge on my card. reply whenever you have time.",billing,low,there is an unknown charge on my card,reply whenever you have time
+my account is locked. no rush.,account,low,my account is locked,no rush
+"Hello team, the dashboard loads very slowly. soon would be helpful.",technical,medium,the dashboard loads very slowly,soon would be helpful
+"Hello team, payment failed but money was deducted. no rush.",billing,low,payment failed but money was deducted,no rush
+I want to delete my account. just a small suggestion.,account,low,I want to delete my account,just a small suggestion
+"Hi, someone else accessed my account. it is critical for us today.",account,high,someone else accessed my account,it is critical for us today
+"Dear support, notifications are not coming. just a small suggestion.",technical,low,notifications are not coming,just a small suggestion
+I cannot log in to my account. it is critical for us today.,account,high,I cannot log in to my account,it is critical for us today
+"Dear support, the app freezes on my phone. it is affecting my work.",technical,medium,the app freezes on my phone,it is affecting my work
+do you offer a free trial. kindly look into it soon.,product,medium,do you offer a free trial,kindly look into it soon
+"Hello team, I was charged twice this month. please look into it.",billing,medium,I was charged twice this month,please look into it
+"Dear support, payment failed but money was deducted. please fix immediately.",billing,high,payment failed but money was deducted,please fix immediately
+"Hello team, I want to delete my account. I need this today.",account,high,I want to delete my account,I need this today
+"Hi, my profile details are not updating. please check soon.",account,medium,my profile details are not updating,please check soon
+"Hello team, can the product integrate with Google Sheets. please look into it.",product,medium,can the product integrate with Google Sheets,please look into it
+I want to cancel my subscription and get my money back. please resolve it this week.,billing,medium,I want to cancel my subscription and get my money back,please resolve it this week
+"Dear support, my profile details are not updating. kindly check and let me know.",account,medium,my profile details are not updating,kindly check and let me know
+"Hi, can the product integrate with Google Sheets. please act now, it is critical.",product,high,can the product integrate with Google Sheets,"please act now, it is critical"
+"Dear support, notifications are not coming. I have been waiting since yesterday.",technical,medium,notifications are not coming,I have been waiting since yesterday
+"I want to cancel my subscription and get my money back. emergency, respond immediately.",billing,high,I want to cancel my subscription and get my money back,"emergency, respond immediately"
+"Hello team, I need a GST invoice for my payment. fix this immediately.",billing,high,I need a GST invoice for my payment,fix this immediately
+the dashboard loads very slowly. there is no rush at all.,technical,low,the dashboard loads very slowly,there is no rush at all
+"Hi, what is the difference between the plans. this is only a suggestion.",product,low,what is the difference between the plans,this is only a suggestion
+"Hi, how do I use the report option. not a big problem for now.",product,low,how do I use the report option,not a big problem for now
+"Dear support, how do I use the report option. please resolve it this week.",product,medium,how do I use the report option,please resolve it this week
+"Hello team, I get an error while saving data. it is critical for us today.",technical,high,I get an error while saving data,it is critical for us today
+"Hello team, I would like a dark mode feature. let me know the status this week.",product,medium,I would like a dark mode feature,let me know the status this week
+"Dear support, the dashboard loads very slowly. please check soon.",technical,medium,the dashboard loads very slowly,please check soon
+"Hi, payment failed but money was deducted. it is not a big problem.",billing,low,payment failed but money was deducted,it is not a big problem
+I was charged twice this month. this is affecting my work a bit.,billing,medium,I was charged twice this month,this is affecting my work a bit
+I would like a dark mode feature. please resolve it this week.,product,medium,I would like a dark mode feature,please resolve it this week
+"Dear support, the app freezes on my phone. this is urgent.",technical,high,the app freezes on my phone,this is urgent
+"Hi, the export button does nothing. no rush.",technical,low,the export button does nothing,no rush
+what is the difference between the plans. take your time with this.,product,low,what is the difference between the plans,take your time with this
+"Hello team, does the premium plan support team members. please act now, it is critical.",product,high,does the premium plan support team members,"please act now, it is critical"
+"Hi, do you offer a free trial. please check this in a few days.",product,medium,do you offer a free trial,please check this in a few days
+"Hello team, I want to delete my account. reply whenever you have time.",account,low,I want to delete my account,reply whenever you have time
+"Hello team, do you offer a free trial. urgent help needed.",product,high,do you offer a free trial,urgent help needed
+"Dear support, the discount was not applied to my bill. it is not a big problem.",billing,low,the discount was not applied to my bill,it is not a big problem
+"Dear support, my account is locked. it can wait.",account,low,my account is locked,it can wait
+"Hi, there is an unknown charge on my card. kindly resolve this in a few days.",billing,medium,there is an unknown charge on my card,kindly resolve this in a few days
+"Hello team, I was charged twice this month. kindly check and let me know.",billing,medium,I was charged twice this month,kindly check and let me know
+file upload is not working. please look into it.,technical,medium,file upload is not working,please look into it
+"Hello team, can the product integrate with Google Sheets. we are losing customers because of this.",product,high,can the product integrate with Google Sheets,we are losing customers because of this
+there is an unknown charge on my card. let me know the status this week.,billing,medium,there is an unknown charge on my card,let me know the status this week
+"Hi, I was charged twice this month. just a small suggestion.",billing,low,I was charged twice this month,just a small suggestion
+password reset email is not received. reply whenever you have time.,account,low,password reset email is not received,reply whenever you have time
+"Hi, does the premium plan support team members. just a small suggestion.",product,low,does the premium plan support team members,just a small suggestion
+the dashboard loads very slowly. fix this immediately.,technical,high,the dashboard loads very slowly,fix this immediately
+"Dear support, is there a mobile version of the product. this is affecting my work a bit.",product,medium,is there a mobile version of the product,this is affecting my work a bit
+"Hello team, can the product integrate with Google Sheets. let me know the status this week.",product,medium,can the product integrate with Google Sheets,let me know the status this week
+I cannot log in to my account. kindly resolve this in a few days.,account,medium,I cannot log in to my account,kindly resolve this in a few days
+what is the difference between the plans. I have been waiting since yesterday.,product,medium,what is the difference between the plans,I have been waiting since yesterday
+"Dear support, the export button does nothing. I need this resolved today.",technical,high,the export button does nothing,I need this resolved today
+"Dear support, is there a mobile version of the product. it is not a big problem.",product,low,is there a mobile version of the product,it is not a big problem
+how do I use the report option. this is only a suggestion.,product,low,how do I use the report option,this is only a suggestion
+"Hello team, what is the difference between the plans. this is very serious.",product,high,what is the difference between the plans,this is very serious
+"Dear support, I want to change my registered email. our whole team is blocked.",account,high,I want to change my registered email,our whole team is blocked
+"Hi, payment failed but money was deducted. there is no rush at all.",billing,low,payment failed but money was deducted,there is no rush at all
+I want to delete my account. this is only a suggestion.,account,low,I want to delete my account,this is only a suggestion
+I want to change my registered email. it is affecting my work.,account,medium,I want to change my registered email,it is affecting my work
+"Hi, is there a mobile version of the product. I need this resolved today.",product,high,is there a mobile version of the product,I need this resolved today
+"Hello team, someone else accessed my account. just a small suggestion.",account,low,someone else accessed my account,just a small suggestion
+"Hello team, OTP is not coming during sign in. it is not a big problem.",account,low,OTP is not coming during sign in,it is not a big problem
+"Dear support, payment failed but money was deducted. kindly check and let me know.",billing,medium,payment failed but money was deducted,kindly check and let me know
+"Dear support, what is the difference between the plans. it is critical for us today.",product,high,what is the difference between the plans,it is critical for us today
+"Dear support, I get an error while saving data. we are losing customers because of this.",technical,high,I get an error while saving data,we are losing customers because of this
+can the product integrate with Google Sheets. I am only curious.,product,low,can the product integrate with Google Sheets,I am only curious
+"Hi, the invoice amount is wrong. let me know the status this week.",billing,medium,the invoice amount is wrong,let me know the status this week
+"Dear support, the app freezes on my phone. no hurry.",technical,low,the app freezes on my phone,no hurry
+"Hi, can you add Tamil language support. this is affecting my work a bit.",product,medium,can you add Tamil language support,this is affecting my work a bit
+"Dear support, my refund has not arrived. please act now, it is critical.",billing,high,my refund has not arrived,"please act now, it is critical"
+"Hi, payment failed but money was deducted. I am waiting for your reply.",billing,medium,payment failed but money was deducted,I am waiting for your reply
+"Hi, the website shows a server error. I am waiting for your reply.",technical,medium,the website shows a server error,I am waiting for your reply
+I want to cancel my subscription and get my money back. take your time with this.,billing,low,I want to cancel my subscription and get my money back,take your time with this
+"Dear support, do you offer a free trial. emergency, respond immediately.",product,high,do you offer a free trial,"emergency, respond immediately"
+"Hello team, how do I use the report option. just curious.",product,low,how do I use the report option,just curious
+I was charged twice this month. we are blocked and cannot work.,billing,high,I was charged twice this month,we are blocked and cannot work
+"Hi, does the premium plan support team members. urgent help needed.",product,high,does the premium plan support team members,urgent help needed
+I would like a dark mode feature. this is a serious problem.,product,high,I would like a dark mode feature,this is a serious problem
+"Dear support, file upload is not working. this is only a suggestion.",technical,low,file upload is not working,this is only a suggestion
+"Dear support, the discount was not applied to my bill. please fix immediately.",billing,high,the discount was not applied to my bill,please fix immediately
+OTP is not coming during sign in. please check soon.,account,medium,OTP is not coming during sign in,please check soon
+can you add Tamil language support. please fix immediately.,product,high,can you add Tamil language support,please fix immediately
+someone else accessed my account. no hurry.,account,low,someone else accessed my account,no hurry
+"Dear support, do you offer a free trial. this is a serious problem.",product,high,do you offer a free trial,this is a serious problem
+"Hello team, notifications are not coming. reply whenever you have time.",technical,low,notifications are not coming,reply whenever you have time
+"Hi, the app crashes when I open it. I need this resolved today.",technical,high,the app crashes when I open it,I need this resolved today
+is there a mobile version of the product. it is affecting my work.,product,medium,is there a mobile version of the product,it is affecting my work
+"Dear support, the discount was not applied to my bill. this is a serious problem.",billing,high,the discount was not applied to my bill,this is a serious problem
+"Hello team, payment failed but money was deducted. please update me on the status.",billing,medium,payment failed but money was deducted,please update me on the status
+the dashboard loads very slowly. this is a serious problem.,technical,high,the dashboard loads very slowly,this is a serious problem
+"Hello team, the export button does nothing. this is a serious problem.",technical,high,the export button does nothing,this is a serious problem
+"Hello team, can the product integrate with Google Sheets. whenever you have time.",product,low,can the product integrate with Google Sheets,whenever you have time
+can the product integrate with Google Sheets. this is very serious.,product,high,can the product integrate with Google Sheets,this is very serious
+the app freezes on my phone. this is very serious.,technical,high,the app freezes on my phone,this is very serious
+"Hello team, I want to delete my account. this is very serious.",account,high,I want to delete my account,this is very serious
+the dashboard loads very slowly. kindly check and let me know.,technical,medium,the dashboard loads very slowly,kindly check and let me know
+"Dear support, can the product integrate with Google Sheets. it is affecting my work.",product,medium,can the product integrate with Google Sheets,it is affecting my work
+payment failed but money was deducted. please check this in a few days.,billing,medium,payment failed but money was deducted,please check this in a few days
+"Dear support, the website shows a server error. please update me on the status.",technical,medium,the website shows a server error,please update me on the status
+"Hi, I want to delete my account. just curious.",account,low,I want to delete my account,just curious
+"Dear support, do you offer a free trial. our whole team is blocked.",product,high,do you offer a free trial,our whole team is blocked
+"Hello team, the export button does nothing. whenever you have time.",technical,low,the export button does nothing,whenever you have time
+the dashboard loads very slowly. please fix immediately.,technical,high,the dashboard loads very slowly,please fix immediately
+"Hi, I want to cancel my subscription and get my money back. I have been waiting since yesterday.",billing,medium,I want to cancel my subscription and get my money back,I have been waiting since yesterday
+is there a mobile version of the product. it is critical for us today.,product,high,is there a mobile version of the product,it is critical for us today
+"Dear support, notifications are not coming. please check this in a few days.",technical,medium,notifications are not coming,please check this in a few days
+"Dear support, payment failed but money was deducted. please look into it.",billing,medium,payment failed but money was deducted,please look into it
+"Dear support, password reset email is not received. just a small suggestion.",account,low,password reset email is not received,just a small suggestion
+my profile details are not updating. kindly resolve this in a few days.,account,medium,my profile details are not updating,kindly resolve this in a few days
+"Hi, I want to cancel my subscription and get my money back. whenever you have time.",billing,low,I want to cancel my subscription and get my money back,whenever you have time
+OTP is not coming during sign in. please fix immediately.,account,high,OTP is not coming during sign in,please fix immediately
+"Dear support, the discount was not applied to my bill. soon would be helpful.",billing,medium,the discount was not applied to my bill,soon would be helpful
+"Hello team, the discount was not applied to my bill. it can wait.",billing,low,the discount was not applied to my bill,it can wait
+"Hello team, what is the difference between the plans. we are losing customers because of this.",product,high,what is the difference between the plans,we are losing customers because of this
+"Hi, the website shows a server error. please resolve it this week.",technical,medium,the website shows a server error,please resolve it this week
+"Dear support, the invoice amount is wrong. I am only curious.",billing,low,the invoice amount is wrong,I am only curious
+"Hi, I want to cancel my subscription and get my money back. there is no rush at all.",billing,low,I want to cancel my subscription and get my money back,there is no rush at all
+"Hello team, I want to change my registered email. just a small suggestion.",account,low,I want to change my registered email,just a small suggestion
+"Dear support, there is an unknown charge on my card. not a big problem for now.",billing,low,there is an unknown charge on my card,not a big problem for now
+"Dear support, do you offer a free trial. please look into it.",product,medium,do you offer a free trial,please look into it
+"Hi, do you offer a free trial. we are losing customers because of this.",product,high,do you offer a free trial,we are losing customers because of this
+"Dear support, is there a mobile version of the product. let me know the status this week.",product,medium,is there a mobile version of the product,let me know the status this week
+the website shows a server error. urgent help needed.,technical,high,the website shows a server error,urgent help needed
+"Hi, someone else accessed my account. please check soon.",account,medium,someone else accessed my account,please check soon
+there is an unknown charge on my card. I need this resolved today.,billing,high,there is an unknown charge on my card,I need this resolved today
+"the export button does nothing. please act now, it is critical.",technical,high,the export button does nothing,"please act now, it is critical"
+"Hi, I was charged twice this month. please fix immediately.",billing,high,I was charged twice this month,please fix immediately
+"Hi, the invoice amount is wrong. no rush.",billing,low,the invoice amount is wrong,no rush
+I cannot log in to my account. kindly check and let me know.,account,medium,I cannot log in to my account,kindly check and let me know
+"Hello team, do you offer a free trial. please update me on the status.",product,medium,do you offer a free trial,please update me on the status
+"Dear support, I want to delete my account. soon would be helpful.",account,medium,I want to delete my account,soon would be helpful
+can you add Tamil language support. I need this resolved today.,product,high,can you add Tamil language support,I need this resolved today
+"Hi, can you add Tamil language support. just a small suggestion.",product,low,can you add Tamil language support,just a small suggestion
+"Dear support, file upload is not working. kindly look into it soon.",technical,medium,file upload is not working,kindly look into it soon
+"Dear support, is there a mobile version of the product. our whole team is blocked.",product,high,is there a mobile version of the product,our whole team is blocked
+"Hello team, the export button does nothing. take your time.",technical,low,the export button does nothing,take your time
+"Dear support, what is the difference between the plans. emergency, respond immediately.",product,high,what is the difference between the plans,"emergency, respond immediately"
+"Hello team, I need a GST invoice for my payment. it is affecting my work.",billing,medium,I need a GST invoice for my payment,it is affecting my work
+"Dear support, the export button does nothing. I have been waiting since yesterday.",technical,medium,the export button does nothing,I have been waiting since yesterday
+I cannot log in to my account. just a small suggestion.,account,low,I cannot log in to my account,just a small suggestion
+"Hello team, my profile details are not updating. urgent help needed.",account,high,my profile details are not updating,urgent help needed
+"Hi, notifications are not coming. take your time with this.",technical,low,notifications are not coming,take your time with this
+"Hello team, the export button does nothing. our whole team is blocked.",technical,high,the export button does nothing,our whole team is blocked
+"Hi, can the product integrate with Google Sheets. I need this resolved today.",product,high,can the product integrate with Google Sheets,I need this resolved today
+"Hi, what is the difference between the plans. it is affecting my work.",product,medium,what is the difference between the plans,it is affecting my work
+"Hello team, my account is locked. take your time with this.",account,low,my account is locked,take your time with this
+the export button does nothing. kindly resolve this in a few days.,technical,medium,the export button does nothing,kindly resolve this in a few days
+"Dear support, does the premium plan support team members. this is very serious.",product,high,does the premium plan support team members,this is very serious
+the app freezes on my phone. this is a serious problem.,technical,high,the app freezes on my phone,this is a serious problem
+"Hello team, I cannot log in to my account. I need this resolved today.",account,high,I cannot log in to my account,I need this resolved today
+"Dear support, the app freezes on my phone. it is not a big problem.",technical,low,the app freezes on my phone,it is not a big problem
+"Hi, how do I use the report option. please look into it.",product,medium,how do I use the report option,please look into it
+can you add Tamil language support. fix this immediately.,product,high,can you add Tamil language support,fix this immediately
+"Hello team, I get an error while saving data. please check this in a few days.",technical,medium,I get an error while saving data,please check this in a few days
+"Dear support, I would like a dark mode feature. I need this resolved today.",product,high,I would like a dark mode feature,I need this resolved today
+I get an error while saving data. not a big problem for now.,technical,low,I get an error while saving data,not a big problem for now
+"Hi, can you add Tamil language support. I have been waiting since yesterday.",product,medium,can you add Tamil language support,I have been waiting since yesterday
+"Hi, password reset email is not received. there is no rush at all.",account,low,password reset email is not received,there is no rush at all
+what is the difference between the plans. kindly check and let me know.,product,medium,what is the difference between the plans,kindly check and let me know
+the dashboard loads very slowly. please resolve it this week.,technical,medium,the dashboard loads very slowly,please resolve it this week
+"Hello team, the invoice amount is wrong. please act now, it is critical.",billing,high,the invoice amount is wrong,"please act now, it is critical"
+"Hi, does the premium plan support team members. emergency, respond immediately.",product,high,does the premium plan support team members,"emergency, respond immediately"
+"Hello team, the app freezes on my phone. please look into it.",technical,medium,the app freezes on my phone,please look into it
+"Hello team, password reset email is not received. no rush.",account,low,password reset email is not received,no rush
+"Dear support, someone else accessed my account. it is affecting my work.",account,medium,someone else accessed my account,it is affecting my work
+"Dear support, OTP is not coming during sign in. I need this resolved today.",account,high,OTP is not coming during sign in,I need this resolved today
+"Hi, does the premium plan support team members. just curious.",product,low,does the premium plan support team members,just curious
+I want to cancel my subscription and get my money back. I am only curious.,billing,low,I want to cancel my subscription and get my money back,I am only curious
+the website shows a server error. please check soon.,technical,medium,the website shows a server error,please check soon
+"Hello team, my account is locked. I am only curious.",account,low,my account is locked,I am only curious
+"Hello team, someone else accessed my account. just curious.",account,low,someone else accessed my account,just curious
+"Hello team, the website shows a server error. let me know the status this week.",technical,medium,the website shows a server error,let me know the status this week
+"Dear support, my account is locked. this is a serious problem.",account,high,my account is locked,this is a serious problem
+"Hi, what is the difference between the plans. this is affecting my work a bit.",product,medium,what is the difference between the plans,this is affecting my work a bit
+"Hello team, does the premium plan support team members. please check this in a few days.",product,medium,does the premium plan support team members,please check this in a few days
+"Hi, the export button does nothing. emergency, respond immediately.",technical,high,the export button does nothing,"emergency, respond immediately"
+notifications are not coming. please update me on the status.,technical,medium,notifications are not coming,please update me on the status
+"Hi, I want to delete my account. not a big problem for now.",account,low,I want to delete my account,not a big problem for now
+"Hi, password reset email is not received. please act now, it is critical.",account,high,password reset email is not received,"please act now, it is critical"
+"Hello team, I cannot log in to my account. please act now, it is critical.",account,high,I cannot log in to my account,"please act now, it is critical"
+"Hi, the invoice amount is wrong. please check soon.",billing,medium,the invoice amount is wrong,please check soon
+I want to change my registered email. urgent help needed.,account,high,I want to change my registered email,urgent help needed
+"Hello team, the website shows a server error. no rush.",technical,low,the website shows a server error,no rush
+the dashboard loads very slowly. no hurry.,technical,low,the dashboard loads very slowly,no hurry
+"Dear support, I would like a dark mode feature. kindly look into it soon.",product,medium,I would like a dark mode feature,kindly look into it soon
+"Hi, I would like a dark mode feature. urgent help needed.",product,high,I would like a dark mode feature,urgent help needed
+"Hello team, I want to delete my account. we are losing customers because of this.",account,high,I want to delete my account,we are losing customers because of this
+"Hello team, my account is locked. it is affecting my work.",account,medium,my account is locked,it is affecting my work
+"Hi, I want to cancel my subscription and get my money back. this is only a suggestion.",billing,low,I want to cancel my subscription and get my money back,this is only a suggestion
+"Hi, payment failed but money was deducted. we are blocked and cannot work.",billing,high,payment failed but money was deducted,we are blocked and cannot work
+I would like a dark mode feature. please fix immediately.,product,high,I would like a dark mode feature,please fix immediately
+"Dear support, I was charged twice this month. no hurry.",billing,low,I was charged twice this month,no hurry
+"Hello team, does the premium plan support team members. I need this resolved today.",product,high,does the premium plan support team members,I need this resolved today
+"Hello team, there is an unknown charge on my card. please check this in a few days.",billing,medium,there is an unknown charge on my card,please check this in a few days
+"Dear support, the website shows a server error. this is urgent.",technical,high,the website shows a server error,this is urgent
+the discount was not applied to my bill. not a big problem for now.,billing,low,the discount was not applied to my bill,not a big problem for now
+the website shows a server error. no hurry.,technical,low,the website shows a server error,no hurry
+"Hello team, the website shows a server error. it is critical for us today.",technical,high,the website shows a server error,it is critical for us today
+"Hello team, notifications are not coming. this is very serious.",technical,high,notifications are not coming,this is very serious
+"Hi, is there a mobile version of the product. no rush.",product,low,is there a mobile version of the product,no rush
+"Hi, I would like a dark mode feature. not a big problem for now.",product,low,I would like a dark mode feature,not a big problem for now
+the export button does nothing. please look into it.,technical,medium,the export button does nothing,please look into it
+"Hi, is there a mobile version of the product. I have been waiting since yesterday.",product,medium,is there a mobile version of the product,I have been waiting since yesterday
+"Hi, I get an error while saving data. this is affecting my work a bit.",technical,medium,I get an error while saving data,this is affecting my work a bit
+my refund has not arrived. please resolve it this week.,billing,medium,my refund has not arrived,please resolve it this week
+"Hi, I was charged twice this month. please check soon.",billing,medium,I was charged twice this month,please check soon
+"Hi, can you add Tamil language support. this is very serious.",product,high,can you add Tamil language support,this is very serious
+"Hi, I would like a dark mode feature. please check soon.",product,medium,I would like a dark mode feature,please check soon
+"Hi, the dashboard loads very slowly. just curious.",technical,low,the dashboard loads very slowly,just curious
+the website shows a server error. please fix immediately.,technical,high,the website shows a server error,please fix immediately
+"Hello team, I want to cancel my subscription and get my money back. let me know the status this week.",billing,medium,I want to cancel my subscription and get my money back,let me know the status this week
+my account is locked. fix this immediately.,account,high,my account is locked,fix this immediately
+there is an unknown charge on my card. urgent help needed.,billing,high,there is an unknown charge on my card,urgent help needed
+my account is locked. reply whenever you have time.,account,low,my account is locked,reply whenever you have time
+"Dear support, I would like a dark mode feature. kindly check and let me know.",product,medium,I would like a dark mode feature,kindly check and let me know
+someone else accessed my account. I am only curious.,account,low,someone else accessed my account,I am only curious
+"Dear support, the app crashes when I open it. please fix immediately.",technical,high,the app crashes when I open it,please fix immediately
+password reset email is not received. we are losing customers because of this.,account,high,password reset email is not received,we are losing customers because of this
+"Hello team, I need a GST invoice for my payment. please fix immediately.",billing,high,I need a GST invoice for my payment,please fix immediately
+"Hello team, does the premium plan support team members. we are blocked and cannot work.",product,high,does the premium plan support team members,we are blocked and cannot work
+"Hello team, file upload is not working. reply whenever you have time.",technical,low,file upload is not working,reply whenever you have time
+I want to change my registered email. please look into it.,account,medium,I want to change my registered email,please look into it
+"Dear support, the discount was not applied to my bill. please look into it.",billing,medium,the discount was not applied to my bill,please look into it
+my profile details are not updating. whenever you have time.,account,low,my profile details are not updating,whenever you have time
+"Hi, I want to cancel my subscription and get my money back. take your time.",billing,low,I want to cancel my subscription and get my money back,take your time
+"Hi, payment failed but money was deducted. reply whenever you have time.",billing,low,payment failed but money was deducted,reply whenever you have time
+password reset email is not received. kindly resolve this in a few days.,account,medium,password reset email is not received,kindly resolve this in a few days
+"Dear support, the website shows a server error. it is affecting my work.",technical,medium,the website shows a server error,it is affecting my work
+"Dear support, I cannot log in to my account. just curious.",account,low,I cannot log in to my account,just curious
+"Hello team, how do I use the report option. just a small suggestion.",product,low,how do I use the report option,just a small suggestion
+the app freezes on my phone. let me know the status this week.,technical,medium,the app freezes on my phone,let me know the status this week
+"Hi, does the premium plan support team members. it is critical for us today.",product,high,does the premium plan support team members,it is critical for us today
+"Hello team, does the premium plan support team members. please look into it.",product,medium,does the premium plan support team members,please look into it
+"how do I use the report option. emergency, respond immediately.",product,high,how do I use the report option,"emergency, respond immediately"
+I want to cancel my subscription and get my money back. just a small suggestion.,billing,low,I want to cancel my subscription and get my money back,just a small suggestion
+"Dear support, I was charged twice this month. there is no rush at all.",billing,low,I was charged twice this month,there is no rush at all
+"Dear support, my account is locked. let me know the status this week.",account,medium,my account is locked,let me know the status this week
+I get an error while saving data. this is very serious.,technical,high,I get an error while saving data,this is very serious
+can the product integrate with Google Sheets. please resolve it this week.,product,medium,can the product integrate with Google Sheets,please resolve it this week
+the invoice amount is wrong. fix this immediately.,billing,high,the invoice amount is wrong,fix this immediately
+"Hi, OTP is not coming during sign in. kindly resolve this in a few days.",account,medium,OTP is not coming during sign in,kindly resolve this in a few days
+"Dear support, the app freezes on my phone. I have been waiting since yesterday.",technical,medium,the app freezes on my phone,I have been waiting since yesterday
+"Hi, my account is locked. please check this in a few days.",account,medium,my account is locked,please check this in a few days
+"Hi, there is an unknown charge on my card. it is not a big problem.",billing,low,there is an unknown charge on my card,it is not a big problem
+"Hello team, I was charged twice this month. it is critical for us today.",billing,high,I was charged twice this month,it is critical for us today
+"Dear support, I need a GST invoice for my payment. kindly look into it soon.",billing,medium,I need a GST invoice for my payment,kindly look into it soon
+"Hi, notifications are not coming. emergency, respond immediately.",technical,high,notifications are not coming,"emergency, respond immediately"
+the website shows a server error. I need this resolved today.,technical,high,the website shows a server error,I need this resolved today
+"Hi, do you offer a free trial. just a small suggestion.",product,low,do you offer a free trial,just a small suggestion
+payment failed but money was deducted. no hurry.,billing,low,payment failed but money was deducted,no hurry
+someone else accessed my account. this is urgent.,account,high,someone else accessed my account,this is urgent
+"Hi, I was charged twice this month. please check this in a few days.",billing,medium,I was charged twice this month,please check this in a few days
+the export button does nothing. this is affecting my work a bit.,technical,medium,the export button does nothing,this is affecting my work a bit
+is there a mobile version of the product. please check this in a few days.,product,medium,is there a mobile version of the product,please check this in a few days
+I want to change my registered email. take your time.,account,low,I want to change my registered email,take your time
+do you offer a free trial. fix this immediately.,product,high,do you offer a free trial,fix this immediately
+the app freezes on my phone. this is affecting my work a bit.,technical,medium,the app freezes on my phone,this is affecting my work a bit
+"Hello team, can the product integrate with Google Sheets. we are blocked and cannot work.",product,high,can the product integrate with Google Sheets,we are blocked and cannot work
+I cannot log in to my account. please check soon.,account,medium,I cannot log in to my account,please check soon
+"Hi, I want to delete my account. take your time.",account,low,I want to delete my account,take your time
+"Hello team, I want to cancel my subscription and get my money back. kindly look into it soon.",billing,medium,I want to cancel my subscription and get my money back,kindly look into it soon
+my profile details are not updating. I need this resolved today.,account,high,my profile details are not updating,I need this resolved today
+"Hi, I cannot log in to my account. soon would be helpful.",account,medium,I cannot log in to my account,soon would be helpful
+I get an error while saving data. urgent help needed.,technical,high,I get an error while saving data,urgent help needed
+I would like a dark mode feature. this is only a suggestion.,product,low,I would like a dark mode feature,this is only a suggestion
+"Hi, the dashboard loads very slowly. emergency, respond immediately.",technical,high,the dashboard loads very slowly,"emergency, respond immediately"
+"Hello team, someone else accessed my account. this is affecting my work a bit.",account,medium,someone else accessed my account,this is affecting my work a bit
+password reset email is not received. take your time.,account,low,password reset email is not received,take your time
+the discount was not applied to my bill. this is urgent.,billing,high,the discount was not applied to my bill,this is urgent
+"Hello team, I was charged twice this month. kindly look into it soon.",billing,medium,I was charged twice this month,kindly look into it soon
+"Hello team, file upload is not working. take your time with this.",technical,low,file upload is not working,take your time with this
+"Hi, can you add Tamil language support. we are blocked and cannot work.",product,high,can you add Tamil language support,we are blocked and cannot work
+"Hi, the discount was not applied to my bill. please update me on the status.",billing,medium,the discount was not applied to my bill,please update me on the status
+"Hello team, I want to delete my account. it is not a big problem.",account,low,I want to delete my account,it is not a big problem
+"Dear support, can you add Tamil language support. take your time with this.",product,low,can you add Tamil language support,take your time with this
+"Hello team, the website shows a server error. fix this immediately.",technical,high,the website shows a server error,fix this immediately
+"Hello team, I want to change my registered email. fix this immediately.",account,high,I want to change my registered email,fix this immediately
+"Dear support, the app crashes when I open it. fix this immediately.",technical,high,the app crashes when I open it,fix this immediately
+my account is locked. it is critical for us today.,account,high,my account is locked,it is critical for us today
+"Hello team, payment failed but money was deducted. this is very serious.",billing,high,payment failed but money was deducted,this is very serious
+"Hello team, someone else accessed my account. it is not a big problem.",account,low,someone else accessed my account,it is not a big problem
+"Hello team, how do I use the report option. it is not a big problem.",product,low,how do I use the report option,it is not a big problem
+the invoice amount is wrong. I need this today.,billing,high,the invoice amount is wrong,I need this today
+I need a GST invoice for my payment. not a big problem for now.,billing,low,I need a GST invoice for my payment,not a big problem for now
+"Dear support, what is the difference between the plans. please check this in a few days.",product,medium,what is the difference between the plans,please check this in a few days
+the dashboard loads very slowly. this is very serious.,technical,high,the dashboard loads very slowly,this is very serious
+"Hi, the invoice amount is wrong. just a small suggestion.",billing,low,the invoice amount is wrong,just a small suggestion
+"Hi, does the premium plan support team members. not a big problem for now.",product,low,does the premium plan support team members,not a big problem for now
+"Dear support, how do I use the report option. I need this today.",product,high,how do I use the report option,I need this today
+how do I use the report option. I am only curious.,product,low,how do I use the report option,I am only curious
+do you offer a free trial. there is no rush at all.,product,low,do you offer a free trial,there is no rush at all
+"Dear support, someone else accessed my account. please check this in a few days.",account,medium,someone else accessed my account,please check this in a few days
+"Hello team, how do I use the report option. there is no rush at all.",product,low,how do I use the report option,there is no rush at all
